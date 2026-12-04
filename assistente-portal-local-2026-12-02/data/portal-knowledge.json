@@ -1,0 +1,272 @@
+[
+  {
+    "title": "Inteligência Analítica",
+    "url": "pages/inteligencia-analitica.html",
+    "text": "Central de dashboards e soluções analíticas da BU Empresas e Negócios.",
+    "keywords": "dashboards indicadores análise público temas"
+  },
+  {
+    "title": "Capacitação e treinamento",
+    "url": "pages/capacitacao.html",
+    "text": "Materiais de apoio, soluções e encontros para desenvolver seus conhecimentos.",
+    "keywords": "capacitação treinamento cursos aprendizado desenvolvimento"
+  },
+  {
+    "title": "Portal PJ",
+    "url": "index.html",
+    "text": "Página inicial do Portal PJ.",
+    "keywords": "início home empresas negócios"
+  },
+  {
+    "title": "Conteúdos para o dia a dia",
+    "url": "pages/conteudos.html",
+    "text": "Informação prática, perspectivas e materiais para sua empresa.",
+    "keywords": "conteúdo dia a dia informação"
+  },
+  {
+    "title": "Links úteis",
+    "url": "pages/links.html",
+    "text": "Sistemas, ferramentas, indicadores e materiais.",
+    "keywords": "links atalhos ferramentas sistemas"
+  },
+  {
+    "title": "Meus resultados",
+    "url": "pages/resultados.html",
+    "text": "Área preparada para indicadores, relatórios e integrações.",
+    "keywords": "resultados indicadores relatórios dashboard"
+  },
+  {
+    "title": "Agendamentos",
+    "url": "pages/agendamentos.html",
+    "text": "Canais para agendar um atendimento.",
+    "keywords": "agenda horário atendimento contato"
+  },
+  {
+    "title": "Fale com a Matriz",
+    "url": "pages/contato.html",
+    "text": "Canais e formulário de contato.",
+    "keywords": "fale matriz contato ajuda"
+  },
+  {
+    "title": "Sobre o Portal PJ",
+    "url": "pages/sobre.html",
+    "text": "Conheça a proposta e a experiência do Portal PJ.",
+    "keywords": "sobre institucional experiência"
+  },
+  {
+    "title": "Lives do Portal PJ",
+    "url": "pages/lives.html",
+    "text": "Programação de lives e encontros online pelo Microsoft Teams.",
+    "keywords": "lives ao vivo teams eventos transmissão"
+  },
+  {
+    "title": "Empresas",
+    "url": "pages/empresas.html",
+    "text": "Informações e atalhos do portal para apoiar a rotina de Empresas.",
+    "keywords": "por dentro da pj empresas"
+  },
+  {
+    "title": "Negócios",
+    "url": "pages/negocios.html",
+    "text": "Conteúdos e recursos do portal para o dia a dia de Negócios.",
+    "keywords": "por dentro da pj negócios"
+  },
+  {
+    "title": "Plataforma PJ",
+    "url": "pages/plataforma-pj.html",
+    "text": "Acesso aos recursos, materiais e canais de apoio do Portal PJ.",
+    "keywords": "por dentro da pj plataforma pj"
+  },
+  {
+    "title": "MEI Digital",
+    "url": "pages/mei-digital.html",
+    "text": "Conteúdos e materiais do portal para apoiar a rotina do microempreendedor individual.",
+    "keywords": "por dentro da pj mei digital"
+  },
+  {
+    "title": "Metodologia do Programa",
+    "url": "pages/metodologia.html",
+    "text": "Entenda os indicadores, pesos por cargo, scores, limites, 4 Box e ICG.",
+    "keywords": "metodologia resultados ICG 4 Box YTD pesos consistência"
+  },
+  {
+    "title": "Acelera GA - On the Job",
+    "url": "pages/acelera-ga.html",
+    "text": "Objetivo, período do piloto, pontuação, certificação e base de clientes do programa de desenvolvimento do gerente assistente.",
+    "keywords": "acelera GA on the job gerente assistente piloto ROB conversões C-Pro I regulamento"
+  },
+  {
+    "title": "RAR · Indicadores financeiros",
+    "url": "pages/rar.html",
+    "text": "Premissas do RAR, EVA, IEO, PDD, Receita Não Crédito, Custo de Servir e consulta ao dashboard.",
+    "keywords": "RAR EVA IEO CTS custo de servir lucro econômico capital próprio PDD"
+  },
+  {
+    "title": "Metodologia · Visão geral",
+    "url": "pages/metodologia.html#sec-01",
+    "text": "01 / Metodologia Visão geral Resultado Consolida o atingimento acumulado de todos os indicadores aplicáveis, limitando a contribuição de cada um ao seu peso máximo. Consistência Soma a recorrência mensal de cada indicador, ponderada pelo seu peso: a proporção de meses com atingimento acima de 100% da meta. ICG Consolida os indicadores ponderados conforme o nível funcional, considerando integralmente o atingimento obtido. Indicadores → Atingimento → Pesos → Scores → Resultado + Consistência → 4 Box → ICG 4 Box e ICG são duas leituras dos indicadores ponderados. O ICG é calculado diretamente pelos indicadores, independentemente do quadrante.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Cargos e pesos",
+    "url": "pages/metodologia.html#sec-02",
+    "text": "02 / Metodologia Cargos e pesos O nível funcional determina os indicadores aplicáveis e seus pesos. Todos compõem os dois eixos, cada um com máximo de 100 pontos. Selecione um cargo para atualizar o exemplo de ICG e destacar os pesos. GC · Gerente de Conta AG · Gerente de Agência GR · Gerente Regional GG · Gerente de Gestão Pesos dos indicadores por nível funcional Indicador GC AG GR GG ROB Crédito 25% 25% 20% 25% ROB Não Crédito 20% 15% 15% 15% TPV 15% 15% 20% 15% Faturamento Líquido 15% 15% 15% 15% BSC 15% 15% 10% 15% EncantaBra 10% 10% 10% 10% Discricionário Não aplicável 5% 10% 5% Soma dos pesos 100% 100% 100% 100% Pesos por nível funcional: os indicadores totalizam 100% para todos os cargos. GC possui 6 indicadores aplicáveis; AG, GR e GG possuem 7.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Como o atingimento é calculado",
+    "url": "pages/metodologia.html#sec-03",
+    "text": "03 / Metodologia Como o atingimento é calculado Atingimento = Realizado / Meta O quociente é exibido em percentual: realizado 115,4 e meta 100 resultam em 115,4%. Atingimento acumulado · YTD e últimos 12 meses Atingimento acumulado = Soma do realizado no período / Soma da meta ou do orçado no mesmo período Nos dois períodos avaliados, o cálculo considera a soma dos resultados realizados dividida pela soma das metas ou dos valores orçados correspondentes. No YTD, são considerados os meses de janeiro até o período selecionado; nos últimos 12 meses, os meses que compõem a janela móvel. O acumulado é calculado pela razão entre essas somas, e não pela média dos percentuais de atingimento mensais. Mensal · diagnóstico de tendência Representa o desempenho isolado de cada mês e é utilizado principalmente para leitura de tendência. YTD · acumulado no ano YTD significa Year to Date: acumulado do início do ano até a última atualização de GDAD e POBJ. Essa leitura reúne os resultados de janeiro até essa atualização para mostrar o desempenho acumulado no ano. Últimos 12 meses · sustentabilidade Representa uma janela móvel de desempenho e permite analisar sustentabilidade, estabilidade e efeitos de sazonalidade.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Regra de pontuação da 4 Box",
+    "url": "pages/metodologia.html#sec-04",
+    "text": "04 / Metodologia Regra de pontuação da 4 Box Resultado acumulado limitado Resultado = Σ [MIN(Atingimento acumulado, 100%) × Peso] Todos os indicadores aplicáveis participam da soma. O percentual é convertido em fator e o peso é usado em pontos: 115,4% de atingimento e peso 25 contribuem com 25 pontos; 80% e peso 25 contribuem com 20 pontos. Recorrência mensal ponderada Recorrência = Meses acima de 100% da meta / Total de meses do período Consistência = Σ (Recorrência × Peso) Calcule a recorrência de cada indicador e multiplique pelo seu peso. Exemplo: 8 de 10 meses acima de 100%, com peso 25, contribuem com 0,80 × 25 = 20 pontos. Um mês exatamente em 100% não entra na contagem de meses acima da meta. Use o mesmo período nos dois eixos: acumulado e meses do YTD ou da janela de 12 meses. Os exemplos pressupõem metas e atingimentos disponíveis para todos os meses do período.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Eixos da 4 Box",
+    "url": "pages/metodologia.html#sec-05",
+    "text": "05 / Metodologia Eixos da 4 Box Os dois eixos usam todos os indicadores aplicáveis ao cargo. Como os pesos somam 100%, cada eixo tem máximo de 100 pontos. Eixo X · horizontal Resultado Consolidação dos atingimentos acumulados, com a contribuição de cada indicador limitada ao seu peso. Baixo Abaixo de 70 pontos Alto A partir de 70 pontos Eixo Y · vertical Consistência Soma das recorrências mensais de todos os indicadores, multiplicadas pelos respectivos pesos. Baixa Até 70 pontos Alta Acima de 70 pontos",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Como são definidos os limites dos eixos",
+    "url": "pages/metodologia.html#sec-06",
+    "text": "06 / Metodologia Como são definidos os limites dos eixos Corte fixo: 70 pontos em cada eixo O corte é o mesmo para todos os cargos. O peso de cada indicador muda conforme o nível funcional; a regra de classificação permanece a mesma.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Matriz 4 Box",
+    "url": "pages/metodologia.html#sec-07",
+    "text": "07 / Metodologia Matriz 4 Box Resultado acumulado limitado × recorrência mensal ponderada. Consistência (Y) Alta Baixa Quadrante 2 Resultado a Recuperar Alta consistência, porém resultado acumulado abaixo de 70 pontos. Quadrante 4 Resultado Sustentado Resultado a partir de 70 pontos e consistência acima de 70 pontos. Quadrante 1 Resultado em Recuperação Resultado abaixo de 70 pontos e consistência até 70 pontos. Quadrante 3 Resultado Oscilante Resultado a partir de 70 pontos, mas consistência até 70 pontos. Baixo Resultado Alto Resultado Resultado (X)",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Como interpretar a posição",
+    "url": "pages/metodologia.html#sec-08",
+    "text": "08 / Metodologia Como interpretar a posição Resultado · 74,5 pts Alto Atingiu o corte de 70 pontos. Consistência · 65 pts Baixa Recorrência mensal ponderada abaixo de 70 pontos. → Quadrante 3 Resultado Oscilante Cruze as classificações dos dois eixos para encontrar o quadrante. Os scores acima são ilustrativos.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · 4 Box × ICG",
+    "url": "pages/metodologia.html#sec-09",
+    "text": "09 / Metodologia 4 Box × ICG 4 Box Finalidade: posicionamento gerencial. Resultado: Σ [MIN(Atingimento acumulado, 100%) × Peso]. Consistência: Σ (Recorrência mensal acima de 100% × Peso). Regra: todos os indicadores aplicáveis nos dois eixos, com corte de 70 pontos. Saída: quadrante. ICG Finalidade: pontuação consolidada de performance. Fórmula: Atingimento × Peso. Regra: sem teto de 100%. Saída: pontuação. A 4 Box mostra onde o profissional está em Resultado × Consistência. O ICG mostra quanto ele efetivamente entregou considerando os pesos dos indicadores.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Cálculo do ICG",
+    "url": "pages/metodologia.html#sec-10",
+    "text": "10 / Metodologia Cálculo do ICG Pontos do indicador = Atingimento YTD × Peso ICG final = Soma dos pontos de todos os indicadores aplicáveis Exemplo ilustrativo para GC . Os atingimentos abaixo não representam dados reais. Valores acima de 100% continuam gerando pontos adicionais no ICG. Exemplo ilustrativo de ICG conforme o cargo selecionado Indicador Atingimento YTD Peso Pontos ICG ilustrativo",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Leituras temporais",
+    "url": "pages/metodologia.html#sec-11",
+    "text": "11 / Metodologia Leituras temporais YTD Mostra a performance acumulada no ano e determina a posição oficial do período. Últimos 12 meses Mostra a performance em uma janela móvel, ajudando a avaliar sustentabilidade e reduzir efeitos de sazonalidade. Histórico mensal Mostra a evolução mês a mês e permite identificar recuperação, estabilidade, deterioração e volatilidade. Posição atual mostra onde o profissional está. Histórico mostra como ele chegou até lá.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Como interpretar o dashboard",
+    "url": "pages/metodologia.html#sec-12",
+    "text": "12 / Metodologia Como interpretar o dashboard Ordem recomendada de leitura para o dashboard do programa, quando disponível. Visão Geral reúne os resultados; Performance detalha as contribuições; Históricos explica a trajetória; Talentos apoia a leitura dos quadrantes e o desenvolvimento. As capturas do guia abaixo são da versão anterior do dashboard. Para os quadrantes e as regras atuais da 4 Box, consulte as seções 4 a 8 desta página. Filtros e navegação de páginas Use o menu à esquerda para alternar entre as páginas e os filtros para definir cargo, segmento, regional, agência e funcionário. Os filtros delimitam os dados exibidos nas análises do dashboard. Identificação do profissional Após selecionar os filtros e o funcionário, confira no cabeçalho as informações do profissional, como cargo, tempo na função, agência e regional. Esse título identifica a pessoa a quem os resultados exibidos se referem. Indicadores de desempenho Comece avaliando atingimento, peso e contribuição de cada indicador. Pontuação ICG Observe a pontuação consolidada do período. 4 Box YTD Verifique o posicionamento oficial no ano. 4 Box · 12 meses Compare com a posição em janela móvel para avaliar sustentabilidade. Scores dos eixos Entenda quais componentes levaram ao posicionamento. Históricos Analise tendência, estabilidade e comportamento dos indicadores. Perfil de competências Observe pontos fortes e oportunidades no perfil de competências. Guidance Observe a posição na 4 Box dos últimos 12 meses e use o guidance do quadrante como apoio ao desenvolvimento gerencial.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Indicadores de contexto",
+    "url": "pages/metodologia.html#sec-13",
+    "text": "13 / Metodologia Indicadores de contexto Os indicadores de RAR , Perda Esperada Recorrente e PDD / Carteira são utilizados, neste momento, para avaliação complementar dos resultados. Eles oferecem contexto adicional para a análise e não compõem o cálculo do Índice de Consistência Gerencial (ICG) .",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Premissas metodológicas",
+    "url": "pages/metodologia.html#sec-premissas",
+    "text": "Metodologia Premissas metodológicas O cargo determina os indicadores aplicáveis e respectivos pesos. Todos os indicadores aplicáveis compõem os dois eixos. O Discricionário não se aplica ao GC. O eixo Resultado limita a contribuição de cada indicador ao seu peso. O ICG considera integralmente o atingimento. O posicionamento oficial considera o YTD. O corte de classificação é de 70 pontos em cada eixo. Cada eixo tem máximo de 100 pontos em todos os cargos. A visão mensal é complementar e utilizada para análise de tendência. A visão de últimos 12 meses permite analisar sustentabilidade da performance.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "Metodologia · Glossário",
+    "url": "pages/metodologia.html#sec-14",
+    "text": "14 / Metodologia Glossário ICG Índice de Consistência Gerencial. 4 Box Matriz de posicionamento baseada no cruzamento entre Resultado e Consistência. YTD Year to Date — acumulado do início do ano até o período selecionado. TPV Volume de contas a pagar e a receber, também chamado de Cash. Fonte: POBJ. ROB Crédito Composto pelo resultado realizado e pelo orçado das linhas de crédito em dia (aplicação). Fonte: GDAD. ROB Não Crédito Composto pelas demais linhas de composição do ROB, considerando o resultado das linhas de receita de serviços, ligadas e captação. Fonte: GDAD. Faturamento Líquido Composto pela linha de Faturamento Líquido. Fonte: GDAD. BSC Atingimento da pontuação mensal do extrato. Fonte: POBJ. EncantaBra Obtido pelo realizado do indicador EncantaBra. Fonte: POBJ. Discricionário Indicador aplicável a determinados níveis funcionais, considerado nos dois eixos.",
+    "keywords": "Metodologia"
+  },
+  {
+    "title": "RAR · Uma leitura integrada dos indicadores financeiros",
+    "url": "pages/rar.html#visao-geral",
+    "text": "01 / RAR Uma leitura integrada dos indicadores financeiros Consulte as premissas do RAR e dos indicadores apresentados na matriz do dashboard: Lucro Econômico, Capital Próprio, EVA, IEO, PDD / Carteira de Aplicação e Receita Não Crédito / Carteira de Aplicação. As fórmulas e a composição de custos desta documentação seguem o material de referência fornecido. Na consulta, confira os filtros e a data-base antes de interpretar os valores.",
+    "keywords": "RAR"
+  },
+  {
+    "title": "RAR · Premissas do RAR",
+    "url": "pages/rar.html#premissas",
+    "text": "02 / RAR Premissas do RAR RAR RAR = (Margem Financeira + Outras Receitas − PDD − Despesas Diretas + Remuneração de Capital) / Capital Próprio O numerador é identificado no material como Lucro Econômico . O denominador é o Capital Próprio . A matriz apresenta o RAR em percentual. Utilize o indicador apurado pelo dashboard para o recorte selecionado; os valores da captura são apenas um exemplo de consulta.",
+    "keywords": "RAR"
+  },
+  {
+    "title": "RAR · Indicadores complementares",
+    "url": "pages/rar.html#indicadores",
+    "text": "03 / RAR Indicadores complementares EVA EVA = (RAR − Custo de Capital) × Capital Próprio Se RAR > Custo de Capital, o EVA é positivo. Se RAR < Custo de Capital, o EVA é negativo. IEO · Índice de Eficiência Operacional IEO = Custo / Margem Financeira PDD / Carteira de Aplicação PDD / Carteira de Aplicação = PDD / Saldo Médio de Crédito em Dia Receita Não Crédito / Carteira de Aplicação Receita Não Crédito / Carteira de Aplicação = Margem não Crédito / Saldo Médio de Crédito em Dia",
+    "keywords": "RAR"
+  },
+  {
+    "title": "RAR · Custo de Servir · CTS",
+    "url": "pages/rar.html#cts",
+    "text": "04 / RAR Custo de Servir · CTS O Custo de Servir é o resultado do modelo de alocação de despesas e custos para atender e manter cada cliente. Divide-se em despesas diretas e custos variáveis, indiretos e de apoio. Nesta visão, o CTS encontra-se acumulado durante o período de referência, até a data-base de apuração.",
+    "keywords": "RAR"
+  },
+  {
+    "title": "RAR · Despesas diretas",
+    "url": "pages/rar.html#despesas-diretas",
+    "text": "05 / RAR Despesas diretas Despesas que podem ser diretamente alocadas às unidades de atendimento, incluindo funcionalismo, estrutura e gestão do segmento. Funcionalismo Folha com encargos Horas extras Treinamento Plano de saúde odontológico PLR Alimentação e refeição Remuneração variável Férias Previdência Transporte e viagens Estrutural Aluguel Manutenção Serviços de vigilância e segurança Água e energia Comunicação IPTU Condomínios Processamento de dados Gestão do segmento B.U. Empresas e Negócios",
+    "keywords": "RAR"
+  },
+  {
+    "title": "RAR · Custos variáveis, indiretos e de apoio",
+    "url": "pages/rar.html#custos-indiretos",
+    "text": "06 / RAR Custos variáveis, indiretos e de apoio Despesas que não podem ser diretamente distribuídas às unidades de atendimento, mas são necessárias ao funcionamento da operação. Negócios Numerário Concessão comercial Crédito Cartão Canais de atendimento Cobrança Seguradora Tarifas Despesas com captação Despesas judiciais Ações trabalhistas Ações cíveis — Segmento e Cartões Honorários Emolumentos e custas processuais Apoio Segurança corporativa Patrimônio ID DITI CRM Marketing Infraestrutura e tecnologia Sistemas e amortização desses sistemas Outros Fraudes e depreciação Overhead Custos corporativos",
+    "keywords": "RAR"
+  },
+  {
+    "title": "RAR · Como consultar o dashboard",
+    "url": "pages/rar.html#consulta",
+    "text": "07 / RAR Como consultar o dashboard Selecione um item para abrir a captura com a área destacada. Use Ampliar trecho para ler os detalhes e Ver dashboard completo para voltar à visão geral. Filtros e data-base Selecione Diretoria, Regional, Agência, Carteira, Grupo e CNPJ Corpo. Confira a data-base exibida antes de analisar a matriz. Hierarquia da matriz Use os controles de expansão da coluna Junção para navegar pelos níveis da matriz. As identificações de junções, nomes e CNPJs foram borradas nesta demonstração. Lucro Econômico e Capital Próprio Localize as duas colunas que correspondem ao numerador e ao denominador da fórmula do RAR. RAR e EVA Consulte o RAR e o EVA para o nível selecionado. Relacione a leitura às fórmulas e ao custo de capital. Eficiência, PDD e Receita Não Crédito Consulte IEO, PDD / Carteira de Aplicação e Receita Não Crédito / Carteira de Aplicação nas colunas à direita.",
+    "keywords": "RAR"
+  },
+  {
+    "title": "Acelera GA · Aprender na prática",
+    "url": "pages/acelera-ga.html#objetivo",
+    "text": "01 / Programa Aprender na prática O Acelera GA - On the Job tem como objetivo desenvolver o gerente assistente por meio da prática, aprimorando habilidades comerciais, análise financeira e de mercado, avaliação de viabilidade econômica e conhecimento do portfólio Bradesco. Habilidades comerciais Desenvolver a atuação comercial no relacionamento com os clientes. Análise financeira e de mercado Aprimorar a leitura da situação financeira e do contexto de mercado das empresas. Viabilidade econômica Fortalecer a avaliação de oportunidades e de sua viabilidade econômica. Portfólio Bradesco Ampliar o conhecimento das soluções e sua aplicação às necessidades dos clientes.",
+    "keywords": "Acelera GA"
+  },
+  {
+    "title": "Acelera GA · Piloto do programa",
+    "url": "pages/acelera-ga.html#piloto",
+    "text": "02 / Período Piloto do programa Início · 01/11/2026 Início do período piloto do Acelera GA - On the Job. Encerramento · 30/12/2026 Fim do período previsto para o piloto. Público do programa: gerentes assistentes. A base de clientes elegíveis pode ser consultada no dashboard, com os filtros de regional, agência e gerente assistente.",
+    "keywords": "Acelera GA"
+  },
+  {
+    "title": "Acelera GA · Como funciona a pontuação",
+    "url": "pages/acelera-ga.html#pontuacao",
+    "text": "03 / Premissas Como funciona a pontuação A tabela de premissas reúne a pontuação base pela evolução do ROB, os bônus por produtos, o acelerador de certificação e o ônus relacionado ao curso obrigatório. Base · ROB (Evolução Resultado) Pontuação base por faixa de evolução do ROB Evolução do ROB Pontos Acima de 20% até 40% 5 pontos Acima de 40% até 70% 10 pontos Acima de 70% 20 pontos Os limites superiores de 40% e 70% pertencem às respectivas faixas. O material de referência não informa pontuação para evolução igual ou inferior a 20%, nem detalha o período-base de comparação do ROB. Bônus · Produtos e conversões Bônus por indicador do Acelera GA Indicador Pontuação Emissão/Ativação de Cartões de Crédito 1 ponto por conversão Cielo · Conquista 2 pontos por conversão Consórcios · Conquista 1 ponto por conversão Seguros · Conquista 1 ponto por conversão Crédito rotativo (ch. flex/garantida) 3 pontos por conversão Câmbio Pronto/Tesouraria 2 pontos por conversão Payments · Conquista 3 pontos por conversão Cadastro Invest Fácil 1 ponto Open Finance 1 ponto por conversão Para Cadastro Invest Fácil, a premissa apresentada informa “1 ponto”, sem especificar a unidade de contagem.",
+    "keywords": "Acelera GA"
+  },
+  {
+    "title": "Acelera GA · Certificação e curso obrigatório",
+    "url": "pages/acelera-ga.html#certificacao",
+    "text": "04 / Formação Certificação e curso obrigatório Acelerador Certificação C-Pro I 5 pontos , conforme a premissa de certificação do programa. Ônus Curso obrigatório −5 pontos , conforme o item de ônus do regulamento. O material apresentado não detalha o curso obrigatório nem a condição de aplicação do ônus de 5 pontos.",
+    "keywords": "Acelera GA"
+  },
+  {
+    "title": "Acelera GA · Conheça a base elegível",
+    "url": "pages/acelera-ga.html#base-clientes",
+    "text": "05 / Clientes Conheça a base elegível A página Base de Clientes do dashboard apresenta os clientes elegíveis ao programa e seus principais dados. Use os filtros para delimitar a análise por regional, agência, gerente assistente, grupo e CNPJ completo. Visão consolidada Consulte a quantidade de grupos, a quantidade de CNPJs, a soma de ROB e o total de produtos da seleção. Perfil das empresas Analise a distribuição por ramo de atividade, tempo de fundação e tempo de relacionamento. Localização Use a visualização geográfica para conhecer a distribuição dos clientes da base. Lista de clientes Consulte os dados de agência, conta, endereço, CNPJ básico, CNPJ completo e razão social para identificar os clientes selecionados.",
+    "keywords": "Acelera GA"
+  },
+  {
+    "title": "Acelera GA · Como consultar o programa",
+    "url": "pages/acelera-ga.html#leitura",
+    "text": "06 / Dashboard Como consultar o programa Selecione um item para ver sua localização nas telas de Premissas e Base de Clientes. Na janela, use “Ampliar trecho” para ler os detalhes e “Ver dashboard completo” para retornar à visão geral. Premissas · Base, bônus e certificação Leia as faixas de evolução do ROB, a pontuação dos produtos e o acelerador de certificação. Premissas · Curso obrigatório Localize o ônus de 5 pontos relacionado ao curso obrigatório. A captura não detalha a condição de aplicação. Base de Clientes · Filtros Delimite regional, agência, gerente assistente, grupo e CNPJ completo antes de analisar a base. Base de Clientes · Visão consolidada Confira a quantidade de grupos e CNPJs, a soma de ROB e o total de produtos da seleção. Base de Clientes · Perfil e localização Compare ramo de atividade, tempo de fundação, tempo de relacionamento e distribuição geográfica dos clientes. Base de Clientes · Lista de clientes Consulte os dados de identificação dos clientes elegíveis após aplicar os filtros.",
+    "keywords": "Acelera GA"
+  }
+]

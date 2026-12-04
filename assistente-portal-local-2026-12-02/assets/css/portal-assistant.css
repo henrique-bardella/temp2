@@ -1,0 +1,43 @@
+/* Estilos autocontidos do componente. */
+.portal-assistant, .portal-assistant *, .portal-assistant-launcher, .portal-assistant-launcher * { box-sizing: border-box; }
+.portal-assistant button, .portal-assistant-launcher { cursor: pointer; font-family: inherit; }
+.portal-assistant-launcher { position: fixed; right: 24px; bottom: 24px; z-index: 1040; display: flex; align-items: center; gap: .65rem; border: 0; border-radius: 999px; padding: .95rem 1.35rem; color: #fff; background: var(--brand, #c90835); box-shadow: 0 8px 30px #55001a35; font: 600 1rem "Segoe UI", sans-serif; }
+.portal-assistant-launcher i { font-size: 1.4rem; }
+.portal-assistant-launcher:hover { background: var(--brand-dark, #970024); }
+.portal-assistant { position: fixed; inset: auto 24px 24px auto; margin: 0; padding: 0; width: 440px; max-width: calc(100vw - 32px); height: 690px; max-height: calc(100dvh - 48px); border: 1px solid #e7e3e2; border-radius: 20px; box-shadow: 0 22px 80px #24010f40; color: #1f2024; background: #fff; overflow: hidden; font: 1rem/1.5 "Segoe UI", sans-serif; }
+.portal-assistant[open] { display: flex; flex-direction: column; }
+.portal-assistant::backdrop { background: #16121a35; }
+.portal-assistant-heading { display: flex; align-items: center; justify-content: space-between; padding: 1.2rem 1.4rem; background: var(--brand, #c90835); color: #fff; flex-shrink: 0; }
+.portal-assistant-heading span { font-size: .875rem; }
+.portal-assistant-heading h2 { font-size: 1.3rem; font-weight: 650; letter-spacing: -.025em; margin: .25rem 0 0; line-height: 1.3; }
+.portal-assistant-close { width: 40px; height: 40px; border: 0; border-radius: 50%; background: #ffffff20; color: white; font-size: 1.8rem; line-height: 1; }
+.portal-assistant-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; padding: .7rem 1rem; border-bottom: 1px solid #eee; font-size: .875rem; color: #686970; }
+.portal-assistant-tools button { border: 0; padding: .25rem; background: transparent; color: #a2062b; text-decoration: underline; }
+.portal-assistant-messages { flex: 1; min-height: 100px; overflow-y: auto; overscroll-behavior: contain; padding: 1rem; background: #faf9f9; }
+.portal-assistant-message { margin-bottom: 1rem; padding: .9rem 1rem; border: 1px solid #eae5e7; border-radius: 14px 14px 14px 3px; background: white; overflow-wrap: anywhere; }
+.portal-assistant-message--user { margin-left: 2rem; background: #fff0f3; border-color: #f2dbe1; border-radius: 14px 14px 3px 14px; }
+.portal-assistant-author { display: block; font-size: .875rem; color: #970024; margin-bottom: .35rem; }
+.portal-assistant-message p { white-space: pre-wrap; font-size: 1rem; margin: 0; }
+.portal-assistant-source-label { display: block; margin-top: .9rem; font-size: .875rem; font-weight: 650; }
+.portal-assistant-sources { padding-left: 1.2rem; margin: .4rem 0; }
+.portal-assistant-sources li { margin: .4rem 0; }
+.portal-assistant-sources a { color: #a2062b; text-decoration: underline; font-size: .9rem; }
+.portal-assistant-mode { display: block; margin-top: .8rem; color: #686970; font-size: .8rem; }
+.portal-assistant-suggestions { display: flex; flex-wrap: wrap; gap: .4rem; padding: .7rem 1rem; border-top: 1px solid #eee; }
+.portal-assistant-suggestions button { border: 1px solid #e7d1d7; background: white; color: #970024; border-radius: 16px; padding: .35rem .7rem; font-size: .875rem; text-align: left; }
+.portal-assistant-suggestions button:hover { background: #fff0f3; }
+.portal-assistant-form { padding: .5rem 1rem 0; }
+.portal-assistant-form label { display: block; font-size: .875rem; font-weight: 600; margin-bottom: .3rem; }
+.portal-assistant-form > div { display: flex; gap: .5rem; align-items: stretch; }
+.portal-assistant-form textarea { width: 100%; min-width: 0; max-height: 100px; resize: none; border: 1px solid #bdb5b8; border-radius: .6rem; padding: .6rem; font: inherit; }
+.portal-assistant-form button { border: 0; border-radius: .6rem; color: white; background: #c90835; padding: .6rem .8rem; font-weight: 600; }
+.portal-assistant button:disabled { opacity: .55; cursor: wait; }
+.portal-assistant-form p { font-size: .8rem; color: #686970; margin: .4rem 0; }
+.portal-assistant-status { font-size: .875rem; color: #686970; margin: 0; padding: 0 1rem .7rem; min-height: 1rem; }
+.portal-assistant :focus-visible, .portal-assistant-launcher:focus-visible { outline: 3px solid #4169b2; outline-offset: 3px; }
+@media (max-width: 575px) {
+  .portal-assistant { right: 8px; bottom: 8px; width: calc(100vw - 16px); max-width: none; height: 740px; max-height: calc(100dvh - 16px); border-radius: 16px; }
+  .portal-assistant-launcher { right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); padding: .8rem 1rem; }
+  .portal-assistant-suggestions { flex-wrap: nowrap; overflow-x: auto; flex-shrink: 0; }
+  .portal-assistant-suggestions button { flex-shrink: 0; max-width: 230px; }
+}

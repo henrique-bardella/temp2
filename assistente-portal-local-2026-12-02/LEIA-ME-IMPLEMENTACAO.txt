@@ -1,0 +1,122 @@
+ASSISTENTE DO PORTAL PJ — CONSULTA LOCAL
+Pacote de implementação · 02/12/2026
+
+1. CONTEÚDO
+
+Este pacote contém somente o popup de consulta local do Portal PJ.
+Não inclui APIs, Python, Groq, chaves, CSVs de clientes, Budget Intelligence,
+Assistente de Mercado ou alterações nos menus e nas páginas do portal.
+As referências aos dois outros agentes também foram excluídas do catálogo.
+
+Arquivos para publicação:
+  assets/css/portal-assistant.css
+  assets/js/portal-assistant.js
+  assets/js/portal-assistant-utils.js
+  assets/js/portal-assistant-init.js
+  assets/js/portal-knowledge.js
+  data/portal-knowledge.json
+
+O arquivo exemplo-popup.html é uma página opcional para conferir a instalação.
+O arquivo MANIFESTO-SHA256.json permite conferir a integridade dos arquivos.
+
+2. INSTALAÇÃO
+
+Copie as pastas assets e data deste pacote para a raiz do portal, mantendo
+a estrutura. Faça uma cópia dos arquivos com os mesmos nomes, caso existam.
+Não substitua app.js, utils.js, global.css ou as páginas existentes.
+
+Na página inicial, antes de </body>, inclua:
+
+  <script type="module" src="assets/js/portal-assistant-init.js"></script>
+
+Em páginas dentro da pasta pages, inclua:
+
+  <script type="module" src="../assets/js/portal-assistant-init.js"></script>
+
+Inclua o script em cada página em que o botão deve aparecer, ou no template
+compartilhado que gera essas páginas. O CSS é carregado automaticamente.
+
+Os caminhos do catálogo, do CSS e das fontes são resolvidos a partir da posição
+do módulo em assets/js. Não é necessário alterar data-base do body.
+Mantenha assets/ e data/ no mesmo nível, inclusive em /portal-pj/.
+
+Se o portal já inicializa initPortalAssistant() pelo app.js, a cópia do módulo
+incluída aqui mantém a mesma exportação. Nesse caso, não é necessário adicionar
+o script de inicialização; o módulo também evita criar dois popups.
+
+Sirva os arquivos por HTTP ou HTTPS, como já ocorre no portal. Abrir por file://
+não funciona devido ao carregamento de módulos e JSON. Não precisa de npm,
+build, bibliotecas externas, API ou processo Python.
+
+Depois da publicação, atualize a página com Ctrl+F5. Se houver cache de CDN,
+invalide os arquivos do pacote segundo a configuração da hospedagem.
+
+3. FUNCIONAMENTO
+
+A única consulta de rede do bot é a leitura do próprio catálogo
+data/portal-knowledge.json. As perguntas são pesquisadas no navegador e não
+são enviadas a uma API. A base é reutilizada durante a sessão da página.
+
+Busca por palavras, ignorando acentos, com prioridade para títulos. Exibe até
+três trechos e seus links. Não gera texto com IA, não calcula indicadores e não
+interpreta a pergunta usando o histórico anterior.
+
+A conversa fica na memória da aba; não utiliza cookies ou localStorage.
+Recarregar a página ou clicar em Limpar conversa apaga as mensagens.
+
+Preserva os ajustes solicitados:
+  - não mostra "Consulte as fontes. Não informe dados de clientes.";
+  - não mostra "Consulta local concluída.";
+  - novas respostas abrem no início do texto, em vez de rolar ao final;
+  - botão para fechar, tecla Esc, sugestões e limpeza da conversa.
+
+O ícone do botão está embutido em SVG; Bootstrap Icons não é necessário.
+O CSS usa vermelho institucional padrão e respeita --brand e --brand-dark
+se essas variáveis já estiverem definidas no portal.
+
+4. BASE DE CONHECIMENTO
+
+O catálogo contém textos de Metodologia, RAR e Acelera GA, além de referências
+de navegação do Portal PJ. As páginas de destino NÃO estão incluídas no ZIP:
+elas devem existir no portal em que o popup será implantado.
+
+Exemplo de registro, em data/portal-knowledge.json:
+
+  {
+    "title": "Título da informação",
+    "url": "pages/minha-pagina.html#secao",
+    "text": "Conteúdo que o bot poderá mostrar ao usuário.",
+    "keywords": "assuntos palavras relacionadas"
+  }
+
+Use JSON válido em UTF-8, com uma lista de registros. Mantenha as quatro
+propriedades como texto. Atualize o catálogo quando a documentação mudar.
+Inclua apenas informações aprovadas para o mesmo público do portal: este JSON
+é um arquivo público para quem tem acesso à hospedagem.
+
+Os links aceitos são index.html ou pages/nome-da-pagina.html, com âncora ou
+query string opcional. Use caminhos relativos à raiz do portal, sem ../.
+Se uma página não existir no ambiente de destino, ajuste ou remova seu registro.
+
+5. CONFERÊNCIA DA IMPLEMENTAÇÃO
+
+Abra exemplo-popup.html pelo mesmo servidor HTTP/HTTPS do portal, ou abra uma
+página na qual adicionou o script.
+
+  1. Confira o botão Assistente do Portal no canto inferior direito.
+  2. Abra e pesquise "Como funciona o Custo de Servir?".
+  3. Confira o trecho e o link pages/rar.html#cts.
+  4. Teste a pergunta "Onde consulto meus resultados?".
+  5. Confira o início de uma resposta longa, Limpar conversa e Esc.
+  6. Confira uma página interna e a largura de celular.
+  7. Na aba Network, não deve existir chamada do bot para /api/agent ou Groq.
+
+Os módulos foram validados por sintaxe, consulta local e fechamento das
+dependências. O ZIP foi verificado para excluir servidor, segredos e outros
+agentes. A verificação visual no navegador não estava disponível nesta sessão.
+
+6. REMOÇÃO
+
+Remova a linha de script adicionada (ou a importação e chamada específicas do
+assistente em app.js, se já existirem). Os arquivos podem permanecer sem efeito.
+Não remova utilitários compartilhados de outras funcionalidades.
