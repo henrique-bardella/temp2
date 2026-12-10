@@ -81,3 +81,84 @@ Apresente uma síntese executiva, gráfico de evolução, waterfall de crescimen
 
 Não incorpore os clientes potenciais ao forecast nesta etapa.
 
+
+
+
+
+Utilize prioritariamente a BASE_RESUMO_CARTEIRA.csv para dimensionar as oportunidades comerciais do produto Descontos.
+
+Considere como referência financeira os resultados das etapas anteriores:
+
+- Fechamento estimado de 2026.
+- Capacidade orgânica de 2027.
+- Orçamento oficial de 2027.
+- Gap orgânico a ser investigado.
+
+Realize as seguintes análises:
+
+1. PANORAMA DA CARTEIRA
+
+Calcule por Diretoria e subsegmento:
+
+- Quantidade total de clientes.
+- Quantidade de clientes com Descontos.
+- Quantidade de clientes sem Descontos.
+- Quantidade de clientes potenciais.
+- Penetração atual.
+- Percentual de oportunidades sobre a carteira.
+- Percentual de potenciais entre clientes sem o produto.
+
+2. BENCHMARK FINANCEIRO
+
+Calcule o resultado médio por subsegmento utilizando exclusivamente os registros NIVEL = GR, agrupados por ANOMES e MAIOR_SUBSEGMENTO_AJUSTADO.
+
+Calcule a média ponderada:
+
+MEDIA_SEGMENTO = SOMA(SOMA_RES_DESC) / SOMA(QUANTIDADE_DESCONTO).
+
+Confirme se QUANTIDADE_DESCONTO corresponde ao denominador original.
+
+Compare o benchmark do subsegmento com os resultados médios das Regionais e Agências.
+
+Identifique médias locais potencialmente distorcidas pelo tamanho reduzido da amostra.
+
+3. DISTRIBUIÇÃO DAS OPORTUNIDADES
+
+Identifique:
+
+- Regionais com maior quantidade de oportunidades.
+- Regionais com maior potencial relativo.
+- Agências com baixa penetração e elevado potencial comercial.
+- Subsegmentos com maior contribuição financeira média.
+- Concentração das oportunidades comerciais.
+
+4. POTENCIAL FINANCEIRO TEÓRICO
+
+Calcule o potencial financeiro teórico utilizando a quantidade de clientes potenciais multiplicada pelo benchmark financeiro do respectivo subsegmento.
+
+Valide a natureza e o horizonte temporal do resultado médio antes de comparar valores financeiros.
+
+Não considere o potencial teórico como forecast ou resultado garantido.
+
+5. ENTREGA
+
+Apresente:
+
+- Resumo executivo.
+- Até cinco indicadores principais.
+- Tabela consolidada por subsegmento.
+- Tabela consolidada por Regional.
+- Ranking das oportunidades.
+- Matriz de penetração versus potencial.
+- Benchmark financeiro por subsegmento.
+- Três conclusões estratégicas.
+
+Utilize BASE_DE_CLIENTES e BASE_MODELO_APRIORI somente para complementar os diagnósticos e priorizar oportunidades.
+
+Não aplique taxas de conversão nesta etapa.
+
+Não altere o forecast orgânico calculado anteriormente.
+
+Não avance para a redistribuição orçamentária.
+
+Disponibilize os resultados analíticos em Excel para utilização nas próximas etapas.
