@@ -21,3 +21,63 @@ Entregue até cinco indicadores principais, gráficos de evolução, tabela comp
 Identifique o comportamento histórico que deverá ser considerado na projeção de fechamento de 2026.
 
 Não realize forecasts, simulações ou redistribuições orçamentárias nesta etapa.
+
+
+
+Utilizando o diagnóstico histórico anterior e a BASE_ORÇADO_REALIZADO_Descontos.xlsx, desenvolva um forecast de realização para novembro e dezembro de 2026.
+
+Compare metodologias de projeção considerando:
+
+- Média móvel dos últimos três e seis meses.
+- Tendência histórica.
+- Crescimento YoY em períodos equivalentes.
+- Comportamento sazonal de novembro e dezembro de 2025.
+- Suavização exponencial, quando tecnicamente aplicável.
+
+Realize backtesting temporal das metodologias, quando possível, apresentando wMAPE, viés, mediana e P90 dos erros absolutos.
+
+Selecione a metodologia mais adequada considerando precisão, estabilidade e limitações do histórico.
+
+Apresente:
+
+- Forecast de novembro e dezembro de 2026.
+- Fechamento estimado de 2026.
+- Atingimento anual projetado.
+- Crescimento estimado em relação a 2025.
+- Gap projetado frente ao orçamento completo de 2026.
+- Comparação das metodologias.
+- Projeções reconciliadas por Diretoria, Regional e Agência.
+
+Utilize gráficos para diferenciar realizado, forecast e orçamento.
+
+Não utilize o orçamento de novembro e dezembro como substituto do realizado projetado.
+
+Informe que existe somente um ciclo anual completo observado para avaliação de sazonalidade.
+
+Não avance para a projeção de 2027 nesta etapa.
+
+Utilize o histórico de 2025, o realizado até outubro de 2026 e o forecast de fechamento de 2026 calculado na etapa anterior para projetar a capacidade orgânica de realização do produto Descontos em 2027.
+
+Considere tendência, crescimento histórico, sazonalidade e comportamento individual das estruturas.
+
+Projete mensalmente janeiro a dezembro de 2027 por Diretoria, Regional e Agência.
+
+Compare o forecast orgânico com o orçamento oficial da Diretoria para 2027.
+
+Apresente:
+
+- Fechamento estimado de 2026.
+- Forecast orgânico de 2027.
+- Orçamento oficial de 2027.
+- Crescimento orgânico projetado.
+- Crescimento exigido pelo orçamento.
+- Gap orgânico.
+- Atingimento projetado sem novas iniciativas comerciais.
+- Participação das regionais e agências na capacidade projetada.
+
+Destaque quanto do crescimento exigido poderá ser sustentado pela trajetória histórica e quanto dependerá de iniciativas comerciais adicionais.
+
+Apresente uma síntese executiva, gráfico de evolução, waterfall de crescimento e tabela consolidada por Regional.
+
+Não incorpore os clientes potenciais ao forecast nesta etapa.
+
