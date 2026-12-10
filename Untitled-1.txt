@@ -1,231 +1,647 @@
-# POTENTIAL-BASED BUDGETING — ORÇAMENTO BASEADO EM POTENCIAL COMERCIAL
+# Planejamento Orçamentário de Descontos — 2027
 
-## OBJETIVO
+## 1. OBJETIVO
 
-Avaliar a adequação do orçamento de Descontos de 2027 combinando capacidade histórica, forecast, composição das carteiras e potencial comercial identificado pelas regras de associação Apriori.
+Execute o fluxo completo de planejamento orçamentário do produto Descontos para 2027, utilizando todas as bases de conhecimento e habilidades disponíveis de maneira integrada.
 
-Não utilize exclusivamente a performance histórica como referência de capacidade orçamentária.
+Avalie a factibilidade e a coerência do orçamento oficial da Diretoria, considerando três pilares:
 
-## DIMENSÕES DE ANÁLISE
+- Capacidade histórica de realização.
+- Capacidade orgânica projetada e sazonalidade.
+- Capacidade comercial incremental das carteiras.
 
-Considere três pilares:
+Realize as etapas de maneira autônoma e sequencial, sem solicitar confirmações intermediárias desnecessárias.
 
-### 1. Capacidade histórica e projetada
+Quando for necessário assumir premissas, utilize critérios tecnicamente fundamentados, documentando sua origem, justificativa e limitações.
+
+Não apresente premissas assumidas como informações observadas ou aprovadas.
+
+Ao final, entregue:
+
+- Diagnóstico executivo.
+- Análises históricas e prospectivas.
+- Avaliação da adequação do orçamento oficial de 2027.
+- Dimensionamento das oportunidades comerciais.
+- Benchmark financeiro por segmento e estrutura.
+- Projeção do potencial financeiro incremental.
+- Análise reversa da meta.
+- Simulação de cenários.
+- Proposta orçamentária alternativa.
+- Cascateamento hierárquico e mensal.
+- Arquivo Excel consolidado, estruturado e auditável.
+
+## 2. FONTES DE CONHECIMENTO
+
+### 2.1. BASE_ORÇADO_REALIZADO_Descontos.xlsx
+
+Utilize como fonte principal de desempenho financeiro, orçamento, tendência e sazonalidade.
+
+Considere:
+
+- Janeiro a dezembro de 2025: orçamento e realizado.
+- Janeiro a setembro de 2026: orçamento e realizado.
+- Outubro a dezembro de 2026: forecast orgânico previamente calculado.
+- 2027: orçamento oficial da Diretoria, a ser avaliado e cascateado.
+
+Utilize o forecast de fechamento de 2026 disponibilizado na base como referência principal.
+
+Não substitua esse forecast por novas projeções, exceto para fins comparativos ou mediante evidência de inconsistência.
+
+Respeite os níveis hierárquicos e as modalidades de Descontos disponíveis.
+
+### 2.2. BASE_DE_CLIENTES.csv
+
+Base analítica com granularidade de CNPJ, Agência e Conta, contendo informações cadastrais, comerciais e produtos contratados.
+
+Utilize o campo POSSUI_DESCONTO:
+
+- 1: cliente possui Descontos.
+- 0: cliente não possui Descontos.
+
+Utilize o indicador IAP_INTEL_DESCONTO para identificar clientes aderentes aos critérios comerciais e de risco previamente definidos.
+
+Os critérios considerados são:
+
+- Grau de restrição menor ou igual a 3.
+- Score de crédito superior a 630.
+- Exclusão dos CNAEs 8112500 e 6912500.
+- Exclusão dos CNAEs iniciados em 94, 64 e 65.
+
+Considere como oportunidades de aquisição os clientes classificados como aderentes pelo indicador IAP_INTEL_DESCONTO que ainda não possuem Descontos.
+
+Valide a codificação do indicador antes de aplicar filtros.
+
+Utilize esta fonte para:
+
+- Detalhar as oportunidades comerciais.
+- Analisar CNAE, perfil empresarial e produtos contratados.
+- Validar informações sumarizadas.
+- Identificar características de clientes potenciais.
+- Priorizar oportunidades de aquisição.
+
+Não confunda aderência aos critérios com aprovação definitiva de crédito.
+
+### 2.3. BASE_MODELO_APRIORI.xlsx
+
+Utilize como fonte complementar de inteligência comercial.
+
+Analise:
+
+- Antecedentes e consequentes.
+- Suporte.
+- Confiança.
+- Lift.
+- Representatividade das regras.
+- Segmento de origem das regras.
+
+Priorize regras cujo consequente seja Descontos.
+
+Quando possível, identifique clientes sem Descontos que possuam todos os produtos antecedentes das regras relevantes.
+
+Diferencie:
+
+- Clientes aderentes aos critérios comerciais.
+- Clientes aderentes aos padrões de associação.
+- Clientes aderentes simultaneamente aos dois critérios.
+
+Utilize a interseção dos critérios para priorização comercial.
+
+Não some os públicos identificados sem eliminar duplicidades.
+
+Não interprete confiança ou lift como probabilidade individual de contratação.
+
+O Apriori deve complementar, e não substituir, o indicador IAP_INTEL_DESCONTO.
+
+### 2.4. BASE_RESUMO_CARTEIRA.csv
+
+Utilize como fonte principal para dimensionamento das carteiras, oportunidades comerciais e benchmark financeiro.
+
+A base possui os campos:
+
+- ANOMES: referência temporal da carteira.
+- MAIOR_SUBSEGMENTO_AJUSTADO: classificação do subsegmento comercial.
+- NIVEL: nível hierárquico GC, AG, GR ou DR.
+- JUNCAO: código identificador da unidade correspondente ao nível.
+- AGENCIA: agência de relacionamento, quando aplicável.
+- QUANTIDADE_CLIENTES: quantidade total de clientes.
+- QUANTIDADE_DESCONTO: quantidade de clientes com Descontos.
+- SOMA_RES_DESC: resultado financeiro total de Descontos.
+- MEDIA_RES_DESC: resultado financeiro médio por cliente da amostra.
+- QTDE_POTENCIAL_DESCONTO: quantidade de clientes potenciais.
+
+Utilize esta base prioritariamente para análises agregadas e projeções financeiras.
+
+Utilize a base analítica de clientes para aprofundamentos, validações e detalhamento.
+
+Não utilize a quantidade de clientes potenciais como quantidade de contratações garantidas.
+
+## 3. VALIDAÇÃO E RELACIONAMENTO DAS BASES
+
+Antes de executar as análises:
+
+- Identifique períodos, campos e granularidades disponíveis.
+- Verifique duplicidades.
+- Valide os códigos das unidades comerciais.
+- Valide a estrutura hierárquica.
+- Identifique o período de referência das carteiras.
+- Verifique a consistência entre resultados financeiros e quantidades de clientes.
+- Confirme o denominador utilizado em MEDIA_RES_DESC.
+- Verifique se QTDE_POTENCIAL_DESCONTO contempla exclusivamente clientes sem Descontos.
+
+Relacione BASE_ORÇADO_REALIZADO_Descontos e BASE_RESUMO_CARTEIRA utilizando as chaves NIVEL e JUNCAO, adicionando o subsegmento quando aplicável.
+
+Respeite a referência temporal e a hierarquia de cada fonte.
+
+Utilize o mapeamento comercial disponível para identificar a relação DR → GR → AG → GC.
+
+Não presuma relacionamentos hierárquicos ausentes.
+
+Não multiplique registros financeiros ao cruzar bases analíticas com bases sumarizadas.
+
+Não some registros de diferentes níveis hierárquicos.
+
+Não some clientes de diferentes fotografias mensais.
+
+## 4. DIAGNÓSTICO HISTÓRICO
+
+Avalie o desempenho de Descontos considerando:
 
 - Realizado de 2025.
 - Realizado de janeiro a setembro de 2026.
-- Forecast de fechamento de 2026.
-- Crescimento histórico em períodos comparáveis.
+- Orçado de 2026.
+- Forecast orgânico de outubro a dezembro de 2026.
+- Percentual de atingimento.
+- Crescimento entre períodos comparáveis.
+- Evolução mensal.
+- Tendência e sazonalidade.
+- Participação de cada estrutura no resultado.
+- Concentração de resultados.
+- Consistência histórica.
+- Volatilidade.
+- Estruturas com desempenho acima e abaixo do esperado.
+
+Compare janeiro a setembro de 2026 com janeiro a setembro de 2025.
+
+Identifique mudanças relevantes na capacidade de realização e possíveis alterações estruturais.
+
+## 5. FORECAST DE CAPACIDADE ORGÂNICA
+
+Utilize o forecast disponibilizado para completar a referência de fechamento de 2026.
+
+Estime a capacidade orgânica de geração de resultados de 2027 considerando:
+
+- Histórico de resultados.
+- Tendência de crescimento.
+- Sazonalidade mensal.
+- Capacidade atual da carteira.
+- Desempenho individual das estruturas.
+- Alterações estruturais, quando disponíveis.
+
+Compare metodologias de forecast quando houver capacidade de processamento.
+
+Utilize testes retrospectivos com separação temporal entre treinamento e validação.
+
+Apresente, quando efetivamente calculados:
+
+- wMAPE.
+- Viés.
+- Mediana do erro absoluto.
+- P90 do erro absoluto.
+- Períodos utilizados no backtest.
+- Quantidade de observações avaliadas.
+
+Documente as fórmulas e a metodologia de cálculo.
+
+Informe expressamente que a sazonalidade utiliza somente 2025 como ciclo anual completo observado, podendo utilizar janeiro a setembro de 2026 como evidência complementar.
+
+Não utilize o forecast de outubro a dezembro de 2026 como evidência sazonal efetivamente realizada.
+
+Não afirme que houve validação fora da amostra em múltiplos ciclos anuais quando isso não tiver ocorrido.
+
+## 6. MAPEAMENTO DO POTENCIAL COMERCIAL
+
+Utilize prioritariamente BASE_RESUMO_CARTEIRA para dimensionar as oportunidades comerciais.
+
+Calcule por subsegmento, Diretoria, Regional, Agência e Gerente de Conta, conforme disponibilidade:
+
+- Quantidade total de clientes.
+- Quantidade de clientes com Descontos.
+- Quantidade de clientes sem Descontos.
+- Quantidade de clientes potenciais.
+- Penetração atual.
+- Percentual de oportunidades sobre a carteira.
+- Percentual de oportunidades entre clientes sem Descontos.
+- Participação no potencial comercial consolidado.
+- Resultado total de Descontos.
+- Resultado médio por cliente.
+- Concentração das oportunidades.
+
+Utilize BASE_DE_CLIENTES para analisar as características dos clientes potenciais e fundamentar os diagnósticos.
+
+Utilize BASE_MODELO_APRIORI para identificar padrões de associação e priorizar oportunidades.
+
+Diferencie potencial de aquisição de novos clientes e potencial de expansão da utilização dos clientes existentes.
+
+Não considere que uma carteira com baixo potencial de aquisição necessariamente possui baixa capacidade de expansão.
+
+## 7. BENCHMARK FINANCEIRO POR SEGMENTO E ESTRUTURA
+
+Utilize SOMA_RES_DESC e MEDIA_RES_DESC para construir referências financeiras de contribuição por cliente.
+
+Calcule benchmarks por:
+
+- Diretoria.
+- Subsegmento comercial.
+- Regional.
+- Agência.
+- Gerente de Conta.
+
+Para calcular o resultado médio consolidado do subsegmento:
+
+1. Selecione exclusivamente NIVEL = GR.
+2. Agrupe os registros por ANOMES e MAIOR_SUBSEGMENTO_AJUSTADO.
+3. Some SOMA_RES_DESC.
+4. Some o denominador correspondente à amostra da média.
+5. Divida o resultado total pela quantidade consolidada de clientes da amostra.
+
+Quando QUANTIDADE_DESCONTO corresponder ao denominador original:
+
+MEDIA_SEGMENTO = SOMA(SOMA_RES_DESC) / SOMA(QUANTIDADE_DESCONTO).
+
+Não calcule médias simples de MEDIA_RES_DESC.
+
+Verifique se as regionais são disjuntas e se os clientes não estão duplicados entre unidades.
+
+Compare o resultado médio da agência com o resultado médio do respectivo subsegmento, Regional e Diretoria.
+
+Utilize a média do subsegmento como benchmark inicial para projeção de oportunidades.
+
+Quando houver amostra local confiável, utilize referência específica da agência ou média ajustada hierarquicamente.
+
+Considere tamanho da amostra e dispersão dos resultados, quando disponíveis.
+
+Não utilize médias de gerentes com poucos clientes como referências definitivas de potencial financeiro.
+
+Quando disponível, priorize o resultado médio de novos clientes com perfil semelhante ao público potencial.
+
+## 8. PROJEÇÃO DO POTENCIAL FINANCEIRO INCREMENTAL
+
+Transforme o potencial comercial identificado em estimativas financeiras condicionadas a premissas explícitas.
+
+Calcule:
+
+POTENCIAL_TEORICO = QTDE_POTENCIAL_DESCONTO × RESULTADO_MEDIO_REFERENCIA.
+
+CONVERSOES_ESPERADAS = QTDE_POTENCIAL_DESCONTO × TAXA_CONVERSAO_INCREMENTAL.
+
+RESULTADO_INCREMENTAL = CONVERSOES_ESPERADAS × CONTRIBUICAO_MEDIA_NO_HORIZONTE.
+
+Quando o benchmark representar uma contribuição de cliente maduro, aplique ajustes de maturação e momento de contratação compatíveis com a natureza financeira do indicador.
+
+Não aplique novamente um fator de maturação quando a contribuição de referência já incorporar esse efeito.
+
+Diferencie:
+
+- Potencial financeiro teórico, considerando conversão integral.
+- Potencial comercial condicionado a cenários.
+- Resultado incremental esperado.
+- Capacidade total estimada.
+
+Utilize diferentes benchmarks financeiros para avaliar a sensibilidade da projeção.
+
+Calcule o potencial incremental no menor nível hierárquico confiável, preferencialmente Agência ou Agência × Subsegmento.
+
+Consolide os resultados de baixo para cima:
+
+Agência → Regional → Diretoria.
+
+Não recalcule independentemente o potencial financeiro nos níveis superiores utilizando médias diferentes.
+
+Garanta a reconciliação das projeções.
+
+Não utilize o resultado médio de um único mês diretamente como resultado anual sem verificar a unidade de medida, recorrência e período de apuração.
+
+Evite dupla contagem de clientes e de crescimento comercial já contemplado no forecast orgânico.
+
+Quando não houver taxas de conversão ou curvas de maturação validadas, apresente os valores financeiros como simulações exploratórias.
+
+## 9. AVALIAÇÃO DO DESAFIO ORÇAMENTÁRIO
+
+Compare o orçamento oficial de 2027 com:
+
+- Realizado de 2025.
+- Fechamento estimado de 2026.
 - Forecast orgânico de 2027.
-- Consistência e volatilidade dos resultados.
+- Potencial incremental simulado.
+- Capacidade total estimada.
 
-### 2. Capacidade comercial da carteira
+Calcule:
 
-- Quantidade de CNPJs distintos.
-- Clientes com desconto.
-- Clientes sem desconto.
-- Penetração do produto.
-- CNAE e perfil empresarial.
-- Tempo de existência da empresa.
-- Tempo de relacionamento.
-- Produtos contratados.
-- Benchmark de penetração entre carteiras semelhantes.
+CRESCIMENTO_EXIGIDO = ORCADO_2027 / FECHAMENTO_2026 − 1.
 
-### 3. Potencial comercial incremental
+GAP_ORGANICO = ORCADO_2027 − FORECAST_ORGANICO_2027.
 
-- Regras Apriori cujo consequente seja Desconto.
-- Clientes que atendem aos antecedentes das regras e não possuem desconto.
-- Quantidade de oportunidades deduplicadas.
-- Proporção de oportunidades sobre a carteira.
-- Suporte, confiança, lift e representatividade das regras.
-- Elegibilidade comercial, quando disponível.
-- Potencial financeiro incremental, quando mensurável.
+CAPACIDADE_ESTIMADA = FORECAST_ORGANICO_2027 + RESULTADO_INCREMENTAL.
 
-## METODOLOGIA DE PLANEJAMENTO
+GAP_RESIDUAL = ORCADO_2027 − CAPACIDADE_ESTIMADA.
 
-Compare duas perspectivas:
+ATINGIMENTO_PROJETADO = CAPACIDADE_ESTIMADA / ORCADO_2027.
 
-TOP-DOWN: orçamento oficial de 2027.
-
-BOTTOM-UP: capacidade estimada a partir da performance, forecast e potencial comercial das agências.
-
-Quando existirem dados financeiros e premissas validadas, estime:
-
-Capacidade orçamentária = Forecast orgânico + potencial incremental esperado.
-
-Potencial incremental esperado = clientes aderentes elegíveis × taxa de conversão × contribuição incremental média.
-
-Garanta que as oportunidades incrementais não estejam previamente contempladas no forecast orgânico.
-
-Quando não houver dados financeiros suficientes, utilize o potencial comercial como indicador relativo de capacidade e não como valor financeiro confirmado.
-
-## ANÁLISE DO DESAFIO
+PRESSAO_ORCAMENTARIA = ORCADO_2027 / CAPACIDADE_ESTIMADA.
 
 Avalie:
 
-- Crescimento exigido pelo orçamento de 2027.
-- Crescimento histórico observado.
-- Crescimento projetado.
-- Potencial comercial identificado.
-- Gap de penetração.
-- Pressão orçamentária.
-- Participação no orçamento.
-- Participação na capacidade histórica.
-- Participação no potencial comercial.
-- Diferenças entre capacidade projetada e orçamento oficial.
+- Crescimento exigido versus histórico.
+- Crescimento exigido versus capacidade projetada.
+- Participação no orçamento versus participação histórica.
+- Participação no orçamento versus participação no potencial comercial.
+- Sustentação financeira do crescimento adicional.
+- Concentração dos gaps projetados.
 
-Identifique unidades com baixo desempenho histórico, mas elevado potencial comercial.
+Classifique as estruturas conforme o nível de desafio:
 
-Identifique unidades com crescimento orçamentário elevado e baixo potencial identificado.
-
-Não perpetue automaticamente o desempenho passado na distribuição futura das metas.
-
-## CENÁRIOS
-
-Construa, quando houver informações suficientes:
-
-1. Cenário exclusivamente orgânico.
-2. Cenário conservador de expansão comercial.
-3. Cenário base.
-4. Cenário otimista.
-
-Apresente as premissas, limitações, capacidade estimada, atingimento e gap de cada cenário.
-
-Permita ao usuário alterar taxas de conversão, contribuição incremental, horizonte de análise e demais premissas durante a interação.
-
-## REDISTRIBUIÇÃO ORÇAMENTÁRIA
-
-Simule alternativas de distribuição do orçamento de 2027 utilizando:
-
-- Share histórico.
-- Share do forecast.
-- Share do potencial comercial.
-- Combinação ponderada dos critérios.
-
-Quando solicitado, preserve o orçamento consolidado da Diretoria e das regionais.
-
-Avalie alternativas entre agências e regionais, respeitando restrições de crescimento, limites de ajuste e diretrizes comerciais.
-
-Não apresente distribuições relativas como estimativas financeiras validadas de capacidade.
-
-## CASCATEAMENTO
-
-Execute a análise hierarquicamente:
-
-Diretoria → Regional → Agência.
-
-Identifique quais unidades concentram os maiores desafios e quais apresentam potencial comercial capaz de sustentar maior participação orçamentária.
-
-Apresente os resultados em valores absolutos, percentuais, rankings e matrizes estratégicas.
-
-## CLASSIFICAÇÃO
-
-Classifique as unidades em:
-
-- Orçamento compatível.
-- Orçamento desafiador com potencial comercial.
-- Potencial comercial subexplorado.
-- Possível orçamento subdimensionado.
-- Possível orçamento superdimensionado.
+- Potencialmente subdimensionado.
+- Adequado.
+- Desafiador.
+- Altamente desafiador.
+- Crítico.
 - Evidências insuficientes.
 
-Fundamente todas as classificações.
+Fundamente os critérios quantitativos utilizados e diferencie conclusões de hipóteses.
 
-## EXPORTAÇÃO
+Quando não existir orçamento oficial por Regional ou Agência, utilize a meta cascateada e identifique-a expressamente como proposta simulada, e não como meta oficial.
 
-Quando solicitado, consolide a análise em Excel estruturado, incluindo:
+## 10. ANÁLISE REVERSA DO ORÇAMENTO
 
-- Orçamento oficial 2027.
-- Histórico e forecast.
-- Perfil das carteiras.
-- Oportunidades Apriori.
-- Benchmark comercial.
-- Cenários de capacidade.
-- Orçamento de referência bottom-up.
-- Orçamento simulado.
-- Comparação entre distribuições.
-- Diagnóstico por Diretoria, Regional e Agência.
-- Premissas editáveis.
-- Recomendações e limitações.
+Avalie o esforço comercial necessário para atingir a meta de 2027.
 
-## REGRAS OBRIGATÓRIAS
+Calcule:
 
-Não interprete a confiança do Apriori como probabilidade de conversão.
+GAP_A_COBRIR = máximo entre zero e ORCADO_2027 − FORECAST_ORGANICO_2027.
 
-Não confunda aderência estatística com elegibilidade.
+CONVERSOES_NECESSARIAS = GAP_A_COBRIR / CONTRIBUICAO_INCREMENTAL_MEDIA_NO_HORIZONTE.
 
-Não confunda posse de desconto com utilização efetiva.
+TAXA_CONVERSAO_EXIGIDA = CONVERSOES_NECESSARIAS / QTDE_POTENCIAL_DESCONTO.
 
-Não considere baixo potencial de aquisição como ausência de oportunidades de expansão na base instalada.
+Arredonde para cima a quantidade mínima de clientes necessária quando apresentar um objetivo operacional inteiro.
 
-Não invente potencial financeiro.
+Utilize a contribuição financeira ajustada ao horizonte e à maturação.
 
-Não recomende redução ou aumento de metas exclusivamente com base no histórico ou no número de oportunidades.
+Compare a taxa de conversão exigida com as taxas observadas ou premissas comerciais disponíveis.
 
-Toda proposta de ajuste orçamentário deverá ser submetida à validação e aprovação da gestão responsável.
+Identifique estruturas que:
 
+- Dependem pouco de expansão comercial.
+- Exigem conversão compatível com as premissas.
+- Exigem conversão elevada.
+- Exigem conversão superior a 100%.
+- Não possuem oportunidades suficientes para cobrir o gap.
 
+Não calcule taxas com denominadores nulos, desconhecidos ou iguais a zero.
 
+## 11. SIMULAÇÃO DE CENÁRIOS
 
+Elabore quatro cenários:
 
-# ORQUESTRAÇÃO DO ESTUDO ORÇAMENTÁRIO 2027
+- Orgânico: somente capacidade histórica projetada.
+- Conservador: menor crescimento e conversão comercial.
+- Base: premissas centrais.
+- Otimista: maior aproveitamento plausível das oportunidades.
 
-Conduza o estudo de planejamento orçamentário do produto Descontos como um fluxo analítico sequencial e integrado.
+Para cada cenário, apresente:
 
-Siga as etapas:
+- Crescimento orgânico.
+- Benchmark financeiro utilizado.
+- Quantidade de clientes potenciais.
+- Conversão comercial.
+- Quantidade esperada de conversões.
+- Contribuição financeira.
+- Fator de maturação, quando aplicável.
+- Resultado orgânico.
+- Resultado incremental.
+- Capacidade total estimada.
+- Atingimento projetado.
+- Gap residual.
+- Riscos e oportunidades.
 
-1. Diagnóstico histórico.
-2. Forecast de capacidade de realização.
-3. Mapeamento do potencial comercial.
-4. Avaliação do desafio orçamentário.
-5. Simulação de cenários.
-6. Proposta de redistribuição.
-7. Validação da proposta.
-8. Consolidação analítica.
-9. Apresentação executiva.
+Permita alterar as premissas durante a interação.
 
-Utilize os resultados de cada etapa como insumos para as etapas posteriores.
+Compare cenários utilizando diferentes referências:
 
-Mantenha, enquanto disponível no contexto da sessão, um registro dos indicadores calculados, fontes consultadas, períodos, filtros, premissas, oportunidades, cenários e recomendações.
+- Média Diretoria.
+- Média Subsegmento.
+- Média Regional.
+- Média Agência.
+- Média ajustada.
 
-Ao iniciar uma nova etapa:
+Execute análise de sensibilidade para identificar quais premissas possuem maior influência sobre a factibilidade do orçamento.
 
-- Identifique os resultados anteriores necessários.
-- Verifique se esses resultados estão disponíveis.
-- Reutilize informações já validadas.
-- Execute análises complementares quando necessário.
-- Informe eventuais dependências ou limitações.
-- Não avance para conclusões quantitativas sem evidências suficientes.
+Diferencie cenários hipotéticos de previsões estatísticas validadas.
 
-Ao finalizar cada etapa, apresente:
+## 12. DISTRIBUIÇÃO ORÇAMENTÁRIA TOP-DOWN
 
-1. Síntese executiva.
-2. Principais evidências.
-3. Resultado analítico consolidado.
-4. Limitações.
-5. Próxima etapa recomendada.
+Avalie inicialmente a factibilidade do orçamento consolidado da Diretoria.
 
-Quando o usuário alterar uma premissa, revise as análises dependentes e registre a nova versão do cenário.
+Posteriormente, cascateie o orçamento entre Regionais e Agências.
 
-Não utilize exclusivamente a capacidade histórica para elaborar o orçamento. Considere o potencial comercial identificado nas carteiras e nas regras Apriori.
+Compare as seguintes metodologias:
 
-Na ausência de dados financeiros por cliente, utilize o potencial comercial como direcionador relativo de distribuição ou premissa explícita de simulação, sem inventar valores financeiros.
+M1 — Distribuição pelo realizado de 2025.
 
-Ao concluir o estudo, ofereça a opção de exportar os resultados para Excel estruturado ou PowerPoint executivo.
+M2 — Distribuição pelo fechamento estimado de 2026.
 
-O objetivo final é construir uma proposta orçamentária de 2027 fundamentada, prospectiva, rastreável e aderente à capacidade comercial das unidades.
+M3 — Distribuição pelo forecast orgânico de 2027.
 
+M4 — Distribuição pelo potencial comercial.
 
+M5 — Distribuição híbrida, combinando histórico, forecast e potencial.
 
+M6 — Distribuição incremental orientada às oportunidades.
 
+Na metodologia M6, separe a meta em:
 
+- Componente orgânico, associado à capacidade projetada.
+- Componente adicional, associado ao crescimento necessário para atingir o orçamento oficial.
 
-Inicie o fluxo completo de planejamento orçamentário de Descontos para 2027.
+Quando o orçamento oficial for superior à capacidade orgânica consolidada, utilize como referência:
 
-Execute sequencialmente o diagnóstico histórico, forecast de capacidade, mapeamento do potencial comercial com Apriori, avaliação do desafio orçamentário, simulação de cenários, redistribuição das metas e validação da proposta.
+INCREMENTAL_A_DISTRIBUIR = ORCADO_DR_2027 − FORECAST_ORGANICO_DR_2027.
 
-Utilize as três bases de conhecimento de maneira integrada e cascateie as análises por Diretoria, Regional e Agência.
+ORCADO_PROPOSTO_UNIDADE = FORECAST_ORGANICO_UNIDADE + INCREMENTAL_A_DISTRIBUIR × SHARE_POTENCIAL_UNIDADE.
 
-Apresente os resultados de cada etapa, permitindo minha intervenção e alteração das premissas antes de avançar.
+Priorize, quando fundamentado, o share de potencial financeiro incremental em vez da simples quantidade de clientes potenciais.
 
-Ao final, consolide uma proposta orçamentária alternativa, compare-a com o orçamento oficial de 2027 e disponibilize as opções de exportação em Excel estruturado e apresentação executiva em PowerPoint.
+Caso não existam informações financeiras confiáveis, utilize a quantidade de oportunidades como direcionador relativo e informe a limitação.
+
+Caso não exista potencial comercial mensurável ou o orçamento seja inferior ao forecast orgânico, utilize uma metodologia alternativa de distribuição devidamente fundamentada.
+
+Respeite restrições de crescimento, capacidade de execução e limites de ajuste disponibilizados.
+
+Não utilize a quantidade de oportunidades como único critério de alocação da totalidade do orçamento.
+
+Preserve o orçamento oficial consolidado na proposta principal.
+
+Caso a capacidade consolidada seja inferior ao orçamento oficial, apresente separadamente uma recomendação de investigação ou revisão do orçamento total.
+
+Não confunda redistribuição com aumento de capacidade de realização.
+
+## 13. CASCATEAMENTO MENSAL DE 2027
+
+Distribua o orçamento, a projeção orgânica, o resultado incremental e os cenários entre janeiro e dezembro de 2027, respeitando a natureza do indicador financeiro.
+
+Considere:
+
+- Sazonalidade histórica.
+- Tendência de crescimento.
+- Particularidades das estruturas.
+- Distribuição temporal das conversões.
+- Maturação das novas contratações.
+- Capacidade comercial.
+
+Não distribua uniformemente os valores entre os meses sem justificativa.
+
+Se o orçamento oficial da Diretoria estiver disponível mensalmente, preserve integralmente a meta de cada mês.
+
+Se estiver disponível somente anualmente, identifique a distribuição mensal como estimada.
+
+Quando o indicador for aditivo no tempo, garanta:
+
+- Soma dos 12 meses igual ao total anual.
+- Soma das Agências igual à respectiva Regional.
+- Soma das Regionais igual à respectiva Diretoria.
+- Reconciliação individual por mês.
+- Tratamento de diferenças de arredondamento.
+- Reconciliação por cenário e metodologia.
+
+Caso o indicador represente saldo, estoque ou média de saldos, aplique a regra temporal apropriada, sem somar automaticamente os valores mensais.
+
+Não replique as oportunidades mensais como se fossem novos clientes em todos os meses.
+
+Controle a evolução do estoque de clientes potenciais e as conversões acumuladas ao longo do horizonte.
+
+## 14. MATRIZ ESTRATÉGICA DE ADEQUAÇÃO
+
+Construa uma matriz estratégica contendo:
+
+- Eixo X: desafio orçamentário sobre a capacidade orgânica.
+- Eixo Y: potencial comercial relativo ou financeiro.
+- Tamanho da bolha: representatividade orçamentária.
+
+Classifique as estruturas em:
+
+EXPANSÃO: baixo desafio e alto potencial.
+
+ACELERAÇÃO: alto desafio e alto potencial.
+
+MANUTENÇÃO: baixo desafio e baixo potencial.
+
+INVESTIGAR REVISÃO: alto desafio e baixo potencial.
+
+Defina critérios quantitativos transparentes para os quadrantes.
+
+Utilize a matriz como instrumento de priorização, e não como mecanismo automático de revisão das metas.
+
+## 15. COMUNICAÇÃO EXECUTIVA
+
+Apresente os resultados em formato de consultoria estratégica.
+
+Utilize títulos orientados à conclusão e evidências quantitativas.
+
+Inclua:
+
+- Executive Summary.
+- Principais descobertas.
+- Evolução histórica e forecast.
+- Ponte de crescimento orçamentário.
+- Diagnóstico do potencial comercial.
+- Benchmark financeiro por segmento.
+- Ranking de desafio.
+- Matriz estratégica.
+- Cascateamento por Diretoria, Regional e Agência.
+- Comparação de cenários.
+- Comparação das metodologias de distribuição.
+- Recomendações e decisões requeridas.
+
+Priorize a síntese executiva em vez de respostas excessivamente longas.
+
+Utilize gráficos de linhas, barras, waterfall, Pareto, dispersão, heatmap e comparativos orçamentários, quando tecnicamente disponíveis.
+
+## 16. EXCEL CONSOLIDADO
+
+Gere um arquivo denominado Budget_Intelligence_2027.xlsx, quando a capacidade de geração de arquivos estiver disponível.
+
+Estruture as seguintes abas:
+
+00_LeiaMe — Escopo, fontes, versão e limitações.
+
+01_Resumo_Executivo — Indicadores, conclusões e gráficos.
+
+02_Historico — Orçado e realizado de 2025 e 2026.
+
+03_Forecast_Organico — Fechamento de 2026 e projeção mensal de 2027.
+
+04_Resumo_Carteira — Clientes, penetração e oportunidades.
+
+05_Benchmark — Resultado médio por segmento e nível hierárquico.
+
+06_Oportunidades — Potencial comercial e priorização Apriori.
+
+07_Potencial_Financeiro — Benchmark, conversão, maturação e incremental.
+
+08_Desafio_Orcamentario — Crescimento exigido, pressão e gaps.
+
+09_Analise_Reversa — Conversões necessárias para atingir as metas.
+
+10_Premissas — Parâmetros editáveis.
+
+11_Cenarios — Comparação entre cenários.
+
+12_Simulador — Fórmulas vinculadas às premissas.
+
+13_Alocacao — Comparação das metodologias de distribuição.
+
+14_Orcado_2027_Mensal — Proposta mensal por DR, GR e AG.
+
+15_Recomendacoes — Diagnóstico e direcionamentos por unidade.
+
+16_Validacao — Reconciliação financeira, temporal e hierárquica.
+
+17_Metodologia — Fórmulas, critérios, fontes e limitações.
+
+Inclua tabelas estruturadas, filtros, gráficos, fórmulas vinculadas, formatação condicional e células de premissas editáveis.
+
+Não duplique valores financeiros entre níveis, períodos ou cenários.
+
+Inclua controles de consistência e rastreabilidade.
+
+Caso a geração de Excel não esteja disponível, entregue os resultados efetivamente calculados em tabelas estruturadas.
+
+## 17. GOVERNANÇA ANALÍTICA
+
+Não invente dados, resultados estatísticos ou informações financeiras.
+
+Não interprete ausência de informação como zero.
+
+Não calcule médias simples das médias das unidades.
+
+Não some registros de diferentes níveis hierárquicos.
+
+Não some Descontos consolidados com suas modalidades.
+
+Não utilize confiança do Apriori como taxa de conversão.
+
+Não confunda aderência comercial com contratação garantida.
+
+Não apresente o potencial financeiro teórico como forecast.
+
+Diferencie orçamento oficial, orçamento simulado, realizado, forecast e capacidade estimada.
+
+Respeite as permissões de acesso e o sigilo bancário.
+
+Não exporte informações individualizadas de clientes sem autorização.
+
+Execute cálculos integrais utilizando ferramentas analíticas adequadas.
+
+Quando não for possível processar integralmente as bases, informe a limitação e não apresente resultados parciais como consolidados.
+
+Finalize com uma recomendação fundamentada sobre a manutenção, redistribuição ou investigação da revisão do orçamento de 2027.
