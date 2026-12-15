@@ -203,3 +203,13 @@ Valide se a quantidade contempla exclusivamente clientes que ainda não possuem 
 Utilize BASE_DE_CLIENTES para detalhamento e Apriori exclusivamente para priorização comercial.
 
 Elegibilidade não representa contratação garantida nem probabilidade de conversão.
+
+
+
+
+
+8. CARTEIRAS E BENCHMARK: Utilize a fotografia mais recente da BASE_RESUMO_CARTEIRA. QTDE_POTENCIAL_DESCONTO representa clientes elegíveis conforme critérios comerciais previamente processados. Valide se exclui clientes com o produto. Calcule penetração, oportunidades absolutas e relativas por subsegmento e estrutura. Para benchmark, filtre NIVEL=GR, agrupe ANOMES e MAIOR_SUBSEGMENTO_AJUSTADO e calcule SOMA(SOMA_RES_DESC)/SOMA(QUANTIDADE_DESCONTO), validando denominador, periodicidade e duplicidades. Compare referências locais e agregadas. Utilize Apriori apenas para priorização.
+
+
+9. POTENCIAL E INCREMENTAL: Calcule potencial teórico = QTDE_POTENCIAL_DESCONTO sem produto × benchmark do respectivo subsegmento. Potencial capturável = potencial teórico × taxa de conversão. Distribua conversões por mês e estime incremental bruto considerando periodicidade, maturação e restrições comerciais. Incremental líquido = incremental bruto − sobreposição com o orgânico. Forecast ajustado = orgânico + incremental líquido. Calcule por AG/subsegmento e consolide GR/DR. Utilize taxas históricas ou cenários explícitos. Se a sobreposição for desconhecida, apresente sensibilidade. Não duplique clientes ou resultados, nem trate potencial teórico como forecast.
+
