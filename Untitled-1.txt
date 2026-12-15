@@ -190,3 +190,16 @@ Apresente também um parecer executivo com gráficos, principais descobertas, op
 Responda objetivamente: quanto do orçamento de 2027 é sustentado pela capacidade orgânica, quanto pelas oportunidades comerciais e quanto permanece sem sustentação identificada?
 
 Não apresente cálculos não executados como resultados efetivos.
+
+
+
+
+Na BASE_RESUMO_CARTEIRA.csv, QTDE_POTENCIAL_DESCONTO representa a quantidade de clientes elegíveis ao produto Descontos, previamente calculada conforme os critérios comerciais e de risco do IAP_INTEL_DESCONTO.
+
+Utilize essa coluna como fonte principal para dimensionar as oportunidades comerciais por GC, AG, GR, DR e subsegmento. Não recalcule a elegibilidade desnecessariamente.
+
+Valide se a quantidade contempla exclusivamente clientes que ainda não possuem Descontos antes de utilizá-la na projeção incremental.
+
+Utilize BASE_DE_CLIENTES para detalhamento e Apriori exclusivamente para priorização comercial.
+
+Elegibilidade não representa contratação garantida nem probabilidade de conversão.
