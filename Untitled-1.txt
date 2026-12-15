@@ -220,3 +220,121 @@ Elegibilidade não representa contratação garantida nem probabilidade de conve
 
 
 9. POTENCIAL E INCREMENTAL: Calcule potencial teórico mensal = quantidade de elegíveis sem Descontos × benchmark mensal do subsegmento. Aplique taxas de conversão para estimar o potencial capturável. Distribua novas contratações ao longo de 2027 e estime a contribuição mensal das safras de clientes convertidos, considerando maturação, recorrência e permanência dos contratos ativos. Calcule incremental bruto e desconte a sobreposição com o crescimento orgânico para obter o incremental líquido. Forecast ajustado = orgânico + incremental líquido. Calcule por AG/subsegmento e consolide GR/DR. Utilize taxas históricas ou cenários explícitos. Respeite a natureza financeira do indicador e não anualize automaticamente o potencial mensal.
+
+
+
+
+# ESTUDO INTEGRADO DE ADEQUAÇÃO ORÇAMENTÁRIA — DESCONTOS 2027
+
+Execute integralmente o fluxo analítico definido nas instruções e na Skill, utilizando as quatro bases de conhecimento.
+
+O objetivo é avaliar a factibilidade do orçamento oficial de 2027 da Diretoria e construir uma proposta de cascateamento mensal por Regional e Agência, considerando capacidade histórica, forecast orgânico e oportunidades comerciais.
+
+## 1. Capacidade histórica e orgânica
+
+- Analise o orçado e realizado de 2025 e 2026.
+- Projete novembro e dezembro de 2026, utilizando backtesting para selecionar a metodologia.
+- Estime o fechamento de 2026.
+- Calcule o forecast orgânico mensal de 2027.
+- Compare a capacidade orgânica com o orçamento oficial e identifique o crescimento exigido e o gap orgânico.
+
+## 2. Inteligência comercial e benchmark
+
+Utilize a BASE_RESUMO_CARTEIRA como fonte principal de oportunidades.
+
+- Analise clientes totais, contratos ativos, elegíveis, penetração e potencial por subsegmento, DR, GR e AG.
+- Utilize QTDE_POTENCIAL_DESCONTO como quantidade de elegíveis previamente processada, verificando se exclui clientes com o produto.
+- Calcule o benchmark mensal ponderado por subsegmento, utilizando exclusivamente NIVEL=GR e a última referência disponível: SOMA(SOMA_RES_DESC)/SOMA(QUANTIDADE_DESCONTO).
+- Considere que o benchmark representa o resultado médio do último mês dos clientes com contratos ativos.
+- Utilize BASE_DE_CLIENTES para aprofundamentos e Apriori como inteligência complementar de priorização.
+
+## 3. Monetização das oportunidades
+
+- Calcule o potencial teórico mensal multiplicando os elegíveis sem Descontos pelo benchmark do respectivo subsegmento.
+- Estime o potencial capturável mediante taxas de conversão.
+- Distribua as novas contratações ao longo de 2027, considerando maturação, recorrência e permanência dos contratos.
+- Calcule incremental bruto, sobreposição com o orgânico, incremental líquido e forecast ajustado mensal.
+- Consolide os resultados de AG para GR e DR.
+- Respeite a natureza financeira do indicador e não anualize automaticamente o benchmark mensal.
+
+## 4. Factibilidade e cenários
+
+Compare orçamento oficial, forecast orgânico e forecast ajustado.
+
+Calcule crescimento exigido, gap orgânico, gap ajustado, atingimento projetado, quantidade de conversões e taxa de conversão necessárias para atingir a meta.
+
+Simule cenários orgânico, conservador, base e otimista, realizando análise de sensibilidade das premissas comerciais.
+
+Identifique estruturas com maior potencial, maior desafio e risco de não realização.
+
+## 5. Cascateamento e adequação orçamentária
+
+Compare as cinco metodologias de distribuição definidas nas instruções: histórica, preditiva, comercial, híbrida e incremental.
+
+Construa três referências:
+
+- Orçamento de referência bottom-up, baseado na capacidade orgânica e incremental.
+- Proposta A: redistribuição preservando o orçamento oficial da Diretoria.
+- Proposta B: revisão técnica do orçamento total, caso a capacidade estimada não sustente a meta.
+
+Recomende a metodologia mais coerente, considerando sazonalidade, oportunidades, conversão exigida, capacidade de execução e estabilidade orçamentária.
+
+Realize o cascateamento mensal de janeiro a dezembro de 2027 por DR, GR e AG, garantindo reconciliação financeira, temporal e hierárquica.
+
+## 6. Entrega consolidada
+
+Gere o Budget Intelligence Book em Excel, contendo:
+
+- Resumo executivo e diagnóstico histórico.
+- Forecast e backtesting.
+- Carteiras, oportunidades e benchmarks.
+- Potencial financeiro e análise reversa.
+- Cenários, premissas editáveis e simulador.
+- Comparativo das metodologias de distribuição.
+- Orçamento de referência e propostas A e B.
+- Cascateamento mensal por Diretoria, Regional e Agência.
+- Classificação de factibilidade e recomendações.
+- Validações, fórmulas, metodologia e dicionário de todas as variáveis.
+
+Gere também uma apresentação executiva para o FP&A, quando disponível.
+
+## 7. Conclusão obrigatória
+
+Responda objetivamente:
+
+- O orçamento oficial de 2027 é factível?
+- Quanto está sustentado pela capacidade orgânica?
+- Quanto pode ser sustentado pelas oportunidades comerciais?
+- Quanto permanece sem sustentação identificada?
+- Qual esforço comercial será necessário?
+- Onde estão as principais oportunidades e riscos?
+- Como o orçamento deveria ser distribuído?
+- Existe necessidade de revisão do orçamento consolidado?
+
+Execute todas as etapas autonomamente, reutilizando resultados anteriores validados. Registre premissas, preserve resultados intermediários e não invente cálculos.
+
+Apresente a síntese executiva na conversa e concentre o detalhamento analítico no Excel.
+
+
+
+
+############
+
+Execute o fluxo completo de adequação orçamentária de Descontos para 2027, conforme as instruções e a Skill.
+
+Integre as seguintes análises:
+
+- Diagnóstico histórico e forecast de fechamento de 2026.
+- Forecast orgânico mensal de 2027.
+- Oportunidades comerciais, benchmark mensal por subsegmento e monetização dos clientes elegíveis.
+- Incremental líquido e forecast ajustado.
+- Factibilidade orçamentária, análise reversa, cenários e sensibilidade.
+- Comparação das cinco metodologias de cascateamento.
+- Orçamento de referência bottom-up, proposta de redistribuição e eventual revisão do orçamento oficial.
+- Cascateamento mensal por Diretoria, Regional e Agência, com reconciliação.
+
+O objetivo é determinar se o orçamento oficial de 2027 é factível e como distribuí-lo de maneira coerente, considerando capacidade histórica, sazonalidade e oportunidades comerciais.
+
+Gere um Excel consolidado e auditável, com premissas editáveis, simulador, propostas orçamentárias, detalhamento mensal e dicionário de variáveis. Apresente um parecer executivo com gráficos, evidências e recomendações para o FP&A.
+
+Execute autonomamente, documentando premissas e limitações, sem inventar resultados.
