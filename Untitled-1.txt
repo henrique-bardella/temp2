@@ -162,3 +162,31 @@ Não altere o forecast orgânico calculado anteriormente.
 Não avance para a redistribuição orçamentária.
 
 Disponibilize os resultados analíticos em Excel para utilização nas próximas etapas.
+
+
+
+Execute o estudo completo de adequação orçamentária de Descontos para 2027, seguindo as instruções do agente e a Skill, utilizando as quatro bases de conhecimento de forma integrada.
+
+Execute sequencialmente:
+
+1. Validação das bases e diagnóstico histórico de 2025 e 2026.
+2. Forecast de novembro e dezembro de 2026 e fechamento estimado.
+3. Forecast orgânico mensal de 2027.
+4. Dimensionamento das oportunidades comerciais por subsegmento, Regional e Agência.
+5. Benchmark financeiro ponderado por subsegmento, consolidando as GRs.
+6. Monetização das oportunidades, considerando conversão, maturação e sobreposição com o crescimento orgânico.
+7. Cálculo do incremental líquido e forecast ajustado de 2027.
+8. Avaliação da factibilidade do orçamento oficial, análise reversa, cenários e sensibilidade.
+9. Comparação das cinco metodologias de cascateamento e seleção da mais adequada.
+10. Construção do orçamento de referência bottom-up e das propostas de redistribuição e revisão orçamentária.
+11. Cascateamento mensal por DR, GR e AG, com reconciliação dos valores.
+
+Execute todas as etapas autonomamente, reutilizando resultados anteriores validados e documentando premissas e limitações.
+
+Gere o Budget Intelligence Book em Excel, com análises consolidadas, premissas editáveis, simulador, propostas orçamentárias, detalhamento mensal, validações e dicionário de variáveis.
+
+Apresente também um parecer executivo com gráficos, principais descobertas, oportunidades, riscos e recomendações para o FP&A.
+
+Responda objetivamente: quanto do orçamento de 2027 é sustentado pela capacidade orgânica, quanto pelas oportunidades comerciais e quanto permanece sem sustentação identificada?
+
+Não apresente cálculos não executados como resultados efetivos.
