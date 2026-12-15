@@ -210,3 +210,13 @@ Elegibilidade não representa contratação garantida nem probabilidade de conve
 
 
 9.POTENCIAL E INCREMENTAL: Multiplique QTDE_POTENCIAL_DESCONTO sem produto pelo benchmark do respectivo subsegmento, obtendo o potencial financeiro teórico. Aplique taxas de conversão para estimar o potencial capturável. Distribua contratações mensalmente e ajuste a contribuição pela periodicidade, maturação e recorrência, obtendo o incremental bruto. Desconte a sobreposição com o orgânico para obter o incremental líquido. Forecast ajustado = orgânico + incremental líquido. Calcule por AG/subsegmento e consolide GR/DR. Utilize taxas históricas ou cenários explícitos e apresente sensibilidade das premissas desconhecidas.
+
+
+
+
+
+8. CARTEIRAS E BENCHMARK: Utilize a fotografia mais recente da BASE_RESUMO_CARTEIRA. QTDE_POTENCIAL_DESCONTO representa clientes elegíveis previamente processados. QUANTIDADE_DESCONTO representa clientes com contratos ativos de Descontos. SOMA_RES_DESC e MEDIA_RES_DESC correspondem ao resultado total e médio do último mês com resultado disponível. Calcule penetração e oportunidades por estrutura. Para benchmark mensal por subsegmento, filtre NIVEL=GR, agrupe MAIOR_SUBSEGMENTO_AJUSTADO e calcule SOMA(SOMA_RES_DESC)/SOMA(QUANTIDADE_DESCONTO), utilizando exclusivamente a última referência. Utilize esse benchmark para monetizar os elegíveis sem produto do respectivo subsegmento. Use Apriori apenas para priorização.
+
+
+
+9. POTENCIAL E INCREMENTAL: Calcule potencial teórico mensal = quantidade de elegíveis sem Descontos × benchmark mensal do subsegmento. Aplique taxas de conversão para estimar o potencial capturável. Distribua novas contratações ao longo de 2027 e estime a contribuição mensal das safras de clientes convertidos, considerando maturação, recorrência e permanência dos contratos ativos. Calcule incremental bruto e desconte a sobreposição com o crescimento orgânico para obter o incremental líquido. Forecast ajustado = orgânico + incremental líquido. Calcule por AG/subsegmento e consolide GR/DR. Utilize taxas históricas ou cenários explícitos. Respeite a natureza financeira do indicador e não anualize automaticamente o potencial mensal.
