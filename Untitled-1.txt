@@ -375,3 +375,20 @@ Realize sequencialmente:
 Apresente um parecer executivo que demonstre quanto do orçamento é sustentado pela capacidade orgânica, quanto pelas oportunidades comerciais, qual esforço adicional será necessário e se a recomendação é manter, redistribuir ou revisar a meta.
 
 Execute autonomamente, preserve os resultados intermediários, documente as premissas e limitações e respeite a natureza financeira e temporal dos indicadores. Não invente resultados nem apresente simulações como previsões validadas.
+
+
+
+
+
+
+
+
+
+9. POTENCIAL E NOVOS RESULTADOS: Multiplique os elegíveis sem Descontos pelo benchmark mensal do respectivo subsegmento. Na ausência de taxas históricas de contratação, utilize cenários exploratórios de conversão conservadora (2%), base (5%) e otimista (10%), com aproveitamento do benchmark de 50%, 70% e 90%, respectivamente. Distribua as contratações ao longo de 2027, considerando maturação e permanência dos contratos. Projete novos resultados mensais por AG/subsegmento e consolide GR/DR. Compare a contribuição potencial com o gap orgânico. Não assuma incrementalidade integral nem aplique descontos arbitrários de sobreposição. Documente as premissas e realize análise de sensibilidade.
+
+
+
+
+
+
+6. **Projeção de novos resultados:** monetize os clientes elegíveis sem Descontos utilizando o benchmark mensal por subsegmento, premissas conservadoras de conversão e aproveitamento do resultado médio. Distribua as contratações ao longo de 2027 e avalie a contribuição potencial para o orçamento, sem presumir incrementalidade integral.
