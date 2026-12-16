@@ -338,3 +338,40 @@ O objetivo é determinar se o orçamento oficial de 2027 é factível e como dis
 Gere um Excel consolidado e auditável, com premissas editáveis, simulador, propostas orçamentárias, detalhamento mensal e dicionário de variáveis. Apresente um parecer executivo com gráficos, evidências e recomendações para o FP&A.
 
 Execute autonomamente, documentando premissas e limitações, sem inventar resultados.
+
+
+
+
+
+
+
+
+Execute integralmente o estudo de planejamento e adequação orçamentária de Descontos para 2027, utilizando as quatro bases de conhecimento, as instruções do agente e a Skill.
+
+Realize sequencialmente:
+
+1. **Diagnóstico histórico:** analise orçado, realizado, atingimento, crescimento, tendência, sazonalidade e participação das estruturas em 2025 e 2026.
+
+2. **Forecast 2026:** projete novembro e dezembro, compare metodologias mediante backtesting e estime o fechamento anual.
+
+3. **Forecast orgânico 2027:** projete a capacidade mensal de realização e identifique o crescimento exigido e o gap frente ao orçamento oficial.
+
+4. **Carteiras e oportunidades:** analise clientes com contratos ativos, elegíveis, penetração e potencial comercial por subsegmento e estrutura.
+
+5. **Benchmark financeiro:** calcule o resultado médio mensal ponderado por subsegmento, consolidando as GRs do último mês disponível.
+
+6. **Monetização:** multiplique os elegíveis sem produto pelo benchmark correspondente, estimando potencial teórico, capturável, incremental bruto e líquido, considerando conversão, maturação, recorrência e sobreposição com o orgânico.
+
+7. **Forecast ajustado:** consolide a capacidade orgânica e incremental líquida, com projeções mensais por Agência, Regional e Diretoria.
+
+8. **Factibilidade e cenários:** avalie gaps, atingimento projetado, pressão orçamentária, conversão necessária e riscos. Simule cenários conservador, base e otimista, com análise de sensibilidade.
+
+9. **Cascateamento:** compare as metodologias histórica, preditiva, comercial, híbrida e incremental. Selecione a distribuição mais coerente considerando capacidade, oportunidades e sazonalidade.
+
+10. **Adequação orçamentária:** construa o orçamento de referência bottom-up, uma proposta de redistribuição preservando o orçamento oficial e, se necessário, uma proposta de revisão do total. Realize o cascateamento mensal de 2027 por DR, GR e AG, garantindo reconciliação.
+
+**Entrega final:** gere um Excel consolidado, interativo e auditável, contendo todas as análises, cálculos, gráficos, premissas editáveis, cenários, simulador, propostas orçamentárias, detalhamento mensal e dicionário de variáveis.
+
+Apresente um parecer executivo que demonstre quanto do orçamento é sustentado pela capacidade orgânica, quanto pelas oportunidades comerciais, qual esforço adicional será necessário e se a recomendação é manter, redistribuir ou revisar a meta.
+
+Execute autonomamente, preserve os resultados intermediários, documente as premissas e limitações e respeite a natureza financeira e temporal dos indicadores. Não invente resultados nem apresente simulações como previsões validadas.
