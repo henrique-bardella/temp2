@@ -391,4 +391,27 @@ Execute autonomamente, preserve os resultados intermediários, documente as prem
 
 
 
+
+Execute a auditoria de qualidade e estrutura das duas bases prioritárias da Skill Budget Intelligence 2.0.
+
+Valide as colunas, tipos de dados, quantidade de registros, duplicidades, valores ausentes, granularidade, períodos disponíveis, hierarquia DR/GR/AG e reconciliação financeira.
+
+Analise as seis confirmações obrigatórias do premissas.json:
+
+- resultado_fluxo_aditivo;
+- elegiveis_sem_produto;
+- benchmark_mesma_unidade_financeira;
+- carteira_referencia;
+- valores_possui_realizado;
+- orcamento_2027_periodicidade.
+
+Para cada confirmação, apresente o valor identificado, as evidências encontradas nas bases e a necessidade ou não de confirmação humana.
+
+Verifique também a compatibilidade das colunas reais com o schema.json e a disponibilidade do relacionamento hierárquico entre DR, GR e AG.
+
+Apresente uma tabela consolidada com as configurações recomendadas, inconsistências encontradas e eventuais bloqueios.
+
+Não altere os scripts ou arquivos originais, não assuma informações sem evidências e não execute ainda o processamento orçamentário completo.
+
+
 6. **Projeção de novos resultados:** monetize os clientes elegíveis sem Descontos utilizando o benchmark mensal por subsegmento, premissas conservadoras de conversão e aproveitamento do resultado médio. Distribua as contratações ao longo de 2027 e avalie a contribuição potencial para o orçamento, sem presumir incrementalidade integral.
