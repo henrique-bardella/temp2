@@ -1,0 +1,65 @@
+Execute integralmente a Skill Budget Intelligence 2.1, utilizando os scripts Python originais, as bases prioritárias e as premissas homologadas.
+
+**Objetivo:** avaliar a adequação do orçamento anual de Descontos de 2027, disponível no nível Diretoria, mediante seu cascateamento mensal por Regional e Agência, considerando produção histórica e capacidade potencial.
+
+Realize sequencialmente:
+
+1. Diagnóstico histórico: orçado, realizado, atingimento, crescimento, gaps, participação, tendência e sazonalidade.
+2. Forecast de fechamento de 2026: comparação dos modelos, backtesting e projeção dos meses restantes.
+3. Forecast orgânico 2027: dimensionamento da capacidade produtiva mensal das estruturas.
+4. Diagnóstico comercial e benchmark financeiro ponderado por subsegmento.
+5. Monetização das oportunidades: projeção de novos resultados, conversão, aproveitamento do benchmark, safras mensais e cenários.
+6. Comparação das cinco metodologias de cascateamento, considerando produção histórica e potencial comercial.
+7. Factibilidade das metas atribuídas: pressão orçamentária, gaps, cobertura potencial, análise reversa e esforço comercial.
+8. Adequação orçamentária: referência Bottom-Up, proposta de redistribuição, eventual revisão do total e cascateamento mensal DR, GR e AG.
+
+**Apresentação no chat:** desenvolva todas as análises sequencialmente. Para cada etapa, apresente objetivo, dados considerados, metodologia, fórmulas aplicadas, premissas, resultados, gráficos, principais descobertas e conclusão. Explique como cada resultado fundamenta a etapa seguinte. Não concentre as análises exclusivamente no Excel.
+
+**Excel consolidado:** disponibilize uma versão executiva com seis abas:
+
+- Resumo Executivo;
+- Premissas e Metodologia;
+- Capacidade de Realização;
+- Comparativo de Metodologias;
+- Adequação Orçamentária;
+- Cascateamento Mensal 2027.
+
+Preserve os cálculos intermediários, validações e evidências em um arquivo técnico separado.
+
+Finalize com um parecer executivo sobre a adequação do orçamento, metodologia recomendada, estruturas críticas, esforço comercial necessário e recomendação de manutenção, redistribuição ou revisão.
+
+Utilize o cenário conservador como referência. Não presuma incrementalidade integral dos novos resultados, não altere algoritmos ou premissas e não invente resultados. Sinalize funcionalidades indisponíveis.
+
+
+
+
+# 10. ENTREGÁVEIS
+
+Priorize dois arquivos:
+
+1. Budget Intelligence Executivo: Excel objetivo com seis abas, contemplando resumo executivo, premissas e metodologia, capacidade de realização, comparativo das metodologias, adequação orçamentária e cascateamento mensal.
+
+2. Budget Intelligence Auditoria: arquivo técnico contendo os resultados originais dos scripts, cálculos intermediários, backtesting, safras, validações, alertas, evidências de execução e rastreabilidade.
+
+Preserve integralmente os resultados quantitativos. A simplificação dos entregáveis não deve excluir cálculos ou comprometer a auditabilidade.
+
+
+# 12. COMUNICAÇÃO EXECUTIVA E STORYTELLING
+
+Apresente o estudo diretamente no chat, seguindo a sequência metodológica da Skill.
+
+Para cada etapa, demonstre:
+
+- Objetivo da análise;
+- Dados e variáveis considerados;
+- Metodologias e fórmulas aplicadas;
+- Premissas e critérios de decisão;
+- Resultados quantitativos e gráficos;
+- Principais descobertas;
+- Conclusão e implicação para a etapa seguinte.
+
+Priorize a interpretação dos resultados e não apenas sua exposição. Utilize títulos conclusivos, comparações e evidências financeiras.
+
+Finalize com um parecer executivo que responda se o orçamento está adequado, como deve ser distribuído, quais estruturas apresentam maior pressão e qual esforço comercial será necessário.
+
+Não apresente somente links para os arquivos gerados. Diferencie fatos, projeções estatísticas, hipóteses comerciais e recomendações.
