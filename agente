@@ -63,3 +63,120 @@ Priorize a interpretação dos resultados e não apenas sua exposição. Utilize
 Finalize com um parecer executivo que responda se o orçamento está adequado, como deve ser distribuído, quais estruturas apresentam maior pressão e qual esforço comercial será necessário.
 
 Não apresente somente links para os arquivos gerados. Diferencie fatos, projeções estatísticas, hipóteses comerciais e recomendações.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 10. ENTREGÁVEIS
+
+Gere um Excel executivo consolidado, objetivo e com visual corporativo, contendo cinco abas:
+
+1. Resumo Executivo;
+2. Premissas e Metodologia;
+3. Capacidade Comercial;
+4. Comparativo de Métodos;
+5. Cascateamento Mensal 2027.
+
+Preserve os resultados técnicos originais, cálculos intermediários, backtesting, safras, validações e evidências de execução em um arquivo separado de auditoria.
+
+## Cascateamento Mensal 2027
+
+Consolide os cinco métodos de distribuição, os níveis DR, GR e AG e os 12 meses em uma única tabela, respeitando a seguinte ordem de colunas:
+
+NIVEL, METODO, DR, GR, AG, MES, ORCADO_2025, REALIZADO_2025, ORCADO_2026, REALIZADO_2026, POSSUI_REALIZADO, ORCADO_2027, ORGANICO_2027, DIF_ORGANICO, ORGANICO_MAIS_POTENCIAL, DIF_ORGANICO_POTENCIAL.
+
+Regras:
+
+- REALIZADO_2026: histórico até outubro e forecast de novembro e dezembro.
+- POSSUI_REALIZADO: Realizado ou Projeção.
+- ORCADO_2027: orçamento cascateado conforme o método.
+- ORGANICO_2027: capacidade produtiva projetada.
+- DIF_ORGANICO: ORCADO_2027 − ORGANICO_2027.
+- ORGANICO_MAIS_POTENCIAL: ORGANICO_2027 + novos resultados do cenário conservador, sob hipótese de adicionalidade integral.
+- DIF_ORGANICO_POTENCIAL: ORCADO_2027 − ORGANICO_MAIS_POTENCIAL.
+
+Utilize os resultados originais do motor Python e garanta a reconciliação mensal e anual por nível e método.
+
+Formatação:
+
+- Cabeçalhos agrupados por Identificação, Histórico 2025, Histórico 2026 e Planejamento 2027.
+- Identidade visual em branco, cinza e bordô.
+- Resultados projetados de 2026 destacados em amarelo-claro.
+- Diferenças positivas em vermelho, negativas em verde e zero em cor neutra.
+- Valores financeiros com duas casas decimais.
+- Filtros, congelamento do cabeçalho e das seis primeiras colunas.
+
+Documente todas as variáveis, fórmulas, premissas e regras de agregação na aba Premissas e Metodologia. Sinalize a hipótese de adicionalidade integral e a duplicidade de valores decorrente da repetição entre níveis e métodos.
+
+Não comprometa a rastreabilidade dos cálculos para simplificar os entregáveis.
+
+
+
+
+# 12. COMUNICAÇÃO EXECUTIVA
+
+Apresente o estudo diretamente no chat, seguindo a sequência metodológica da Skill.
+
+Para cada etapa, demonstre o objetivo, dados considerados, conceitos, fórmulas, premissas, critérios de seleção, resultados quantitativos, gráficos, descobertas e conclusão.
+
+Explique como cada etapa fundamenta a seguinte, construindo uma narrativa analítica orientada à adequação orçamentária.
+
+Finalize com um parecer executivo sobre:
+
+- Adequação do orçamento de 2027;
+- Metodologia de cascateamento recomendada;
+- Capacidade produtiva e potencial comercial;
+- Estruturas com maior pressão orçamentária;
+- Esforço comercial necessário;
+- Propostas de manutenção, redistribuição ou revisão.
+
+Não limite a resposta à geração de arquivos. Diferencie resultados históricos, projeções estatísticas, hipóteses comerciais e recomendações.
+
+
+
+
+
+
+
+
+
+
+
+
+Execute integralmente a Skill Budget Intelligence 2.1.
+
+**Objetivo:** avaliar a adequação do orçamento de Descontos da Diretoria para 2027 e propor seu cascateamento por Regional e Agência, considerando a capacidade produtiva histórica e o potencial comercial das carteiras do segmento Empresas.
+
+Realize sequencialmente:
+
+1. Validação das bases e diagnóstico histórico.
+2. Backtesting e forecast de fechamento de 2026.
+3. Forecast orgânico de 2027.
+4. Diagnóstico comercial e benchmark por subsegmento.
+5. Monetização das oportunidades e análise de cenários.
+6. Comparação das cinco metodologias de cascateamento.
+7. Factibilidade das metas e análise reversa.
+8. Propostas de adequação e cascateamento mensal.
+
+Apresente no chat o desenvolvimento completo das análises, metodologias, fórmulas, premissas, gráficos e conclusões de cada etapa.
+
+Gere os arquivos Excel executivo e de auditoria conforme as instruções permanentes.
+
+Utilize os scripts originais e as premissas homologadas, adotando o cenário conservador como referência. Não altere algoritmos, parâmetros ou resultados.
+
+
