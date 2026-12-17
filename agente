@@ -180,3 +180,23 @@ Gere os arquivos Excel executivo e de auditoria conforme as instruções permane
 Utilize os scripts originais e as premissas homologadas, adotando o cenário conservador como referência. Não altere algoritmos, parâmetros ou resultados.
 
 
+
+
+
+# 10. ENTREGÁVEIS
+
+Gere um Excel executivo com cinco abas: Resumo Executivo, Premissas e Metodologia, Capacidade Comercial, Comparativo de Métodos e Cascateamento Mensal 2027.
+
+Na aba Cascateamento Mensal 2027, consolide os cinco métodos, níveis DR/GR/AG e 12 meses, com as colunas:
+
+NIVEL, METODO, DR, GR, AG, MES, ORCADO_2025, REALIZADO_2025, ORCADO_2026, REALIZADO_2026, POSSUI_REALIZADO, ORCADO_2027, ORGANICO_2027, DIF_ORGANICO, ORGANICO_MAIS_POTENCIAL, DIF_ORGANICO_POTENCIAL.
+
+REALIZADO_2026 contempla histórico e forecast, identificados como Realizado ou Projeção. As diferenças correspondem ao orçado menos a respectiva capacidade. ORGANICO_MAIS_POTENCIAL considera os novos resultados conservadores sob hipótese de adicionalidade integral.
+
+Utilize visual branco, cinza e bordô, projeções em amarelo, gaps positivos em vermelho e negativos em verde, filtros e painéis congelados.
+
+Documente variáveis, fórmulas, premissas e regras de agregação. Garanta reconciliação mensal e anual por nível e método, evitando dupla contagem.
+
+Gere separadamente o Excel técnico de auditoria, preservando cálculos, backtesting, validações e evidências do motor Python.
+
+
