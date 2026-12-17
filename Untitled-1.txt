@@ -415,3 +415,40 @@ Não altere os scripts ou arquivos originais, não assuma informações sem evid
 
 
 6. **Projeção de novos resultados:** monetize os clientes elegíveis sem Descontos utilizando o benchmark mensal por subsegmento, premissas conservadoras de conversão e aproveitamento do resultado médio. Distribua as contratações ao longo de 2027 e avalie a contribuição potencial para o orçamento, sem presumir incrementalidade integral.
+
+
+
+
+
+
+Execute integralmente a Skill Budget Intelligence 2.1, utilizando os scripts Python originais e as premissas homologadas no premissas.json.
+
+**Objetivo:** avaliar se o orçamento anual de Descontos de 2027, disponibilizado no nível Diretoria, está adequado à capacidade produtiva histórica e ao potencial comercial das agências, propondo seu cascateamento mensal.
+
+Execute sequencialmente:
+
+1. **Diagnóstico histórico:** analise orçado, realizado, atingimento, crescimento, gaps, participação, tendência e sazonalidade de 2025 e 2026.
+
+2. **Forecast 2026:** compare os modelos estatísticos mediante backtesting, projete novembro e dezembro e estime o fechamento anual por estrutura.
+
+3. **Forecast orgânico 2027:** dimensione a capacidade produtiva mensal das agências e consolide os resultados por GR e DR. Compare com o orçamento oficial.
+
+4. **Diagnóstico comercial:** analise carteiras, contratos ativos, penetração e clientes elegíveis sem Descontos por estrutura e subsegmento.
+
+5. **Benchmark financeiro:** calcule o resultado médio mensal ponderado por subsegmento, utilizando as GRs da última referência disponível.
+
+6. **Monetização:** projete novos resultados considerando elegibilidade, benchmark, conversão, aproveitamento do resultado médio, distribuição mensal das contratações e permanência. Utilize o cenário conservador como referência, sem presumir incrementalidade integral.
+
+7. **Capacidade de realização:** compare a capacidade orgânica e o potencial comercial das estruturas com o orçamento oficial, avaliando cenários e sensibilidade.
+
+8. **Cascateamento:** compare as metodologias histórica, preditiva, comercial, híbrida e incremental, considerando produção histórica e capacidade potencial. Avalie a distribuição do desafio orçamentário entre as agências.
+
+9. **Factibilidade e análise reversa:** após o cascateamento, avalie crescimento exigido, pressão orçamentária, cobertura potencial, gaps, quantidade e taxa de contratação necessárias e equilíbrio entre estruturas.
+
+10. **Adequação orçamentária:** apresente uma referência Bottom-Up, uma proposta de redistribuição preservando o orçamento oficial e uma referência para eventual revisão do total. Realize o cascateamento mensal por DR, GR e AG, garantindo reconciliação.
+
+**Entregáveis:** gere o Budget Intelligence Book consolidado e auditável, contendo cálculos, forecasts, premissas, cenários, comparação das metodologias, propostas, detalhamento mensal, validações, alertas e dicionário de variáveis.
+
+Apresente um parecer executivo com gráficos, evidências, riscos e recomendações, respondendo se o orçamento de 2027 está adequado, como deve ser distribuído e qual esforço comercial será necessário para sua realização.
+
+Utilize exclusivamente os resultados efetivamente processados pelos scripts. Não altere algoritmos ou premissas autonomamente. Sinalize limitações e funcionalidades indisponíveis, sem inventar resultados.
