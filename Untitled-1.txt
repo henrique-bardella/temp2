@@ -452,3 +452,57 @@ Execute sequencialmente:
 Apresente um parecer executivo com gráficos, evidências, riscos e recomendações, respondendo se o orçamento de 2027 está adequado, como deve ser distribuído e qual esforço comercial será necessário para sua realização.
 
 Utilize exclusivamente os resultados efetivamente processados pelos scripts. Não altere algoritmos ou premissas autonomamente. Sinalize limitações e funcionalidades indisponíveis, sem inventar resultados.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+b7 = pd.read_excel(
+    arquivo,
+    sheet_name="BASE",
+    decimal=",",
+    thousands="."
+)
+
+b7.columns = (
+    b7.columns
+    .str.strip()
+    .str.upper()
+)
+
+b7["JUNCAO"] = codigo(b7["JUNCAO"])
+
+b7["NIVEL"] = (
+    b7["NIVEL"]
+    .astype(str)
+    .str.strip()
+    .str.upper()
+)
+
+b7["ANO_MES"] = pd.to_numeric(
+    b7["ANO_MES"], errors="raise"
+)
+
+b7["ANO"] = b7["ANO_MES"] // 100
+b7["MES"] = b7["ANO_MES"] % 100
+
+b7 = b7.loc[
+    b7["NIVEL"].isin(["GR", "AG"])
+    & b7["ANO"].isin([2025, 2026])
+    & b7["MES"].between(1, 12)
+].copy()
+
+b7["ORC_DESCONTOS"] = pd.to_numeric(
+    b7["ORC_DESCONTOS"], errors="raise"
+)
